@@ -243,26 +243,26 @@
       },
       "changes": "Initial production model, preserved unchanged as champion Model v1.",
       "latest_performance_summary": {
-        "as_of": "2026-11-27",
+        "as_of": "2026-11-28",
         "short_0_7": {
           "n_pairs": 4516,
           "n_target_dates": 57,
           "sample_flag": "reportable",
-          "exact_hit": 0.2117,
-          "within_one": 0.5385,
-          "mae": 35.8,
-          "brier": 0.3201,
-          "brier_skill_vs_clim": 0.0262
+          "exact_hit": 0.2124,
+          "within_one": 0.5414,
+          "mae": 35.66,
+          "brier": 0.316,
+          "brier_skill_vs_clim": 0.0433
         },
         "outlook_8_30": {
           "n_pairs": 9379,
           "n_target_dates": 66,
           "sample_flag": "reportable",
-          "exact_hit": 0.1408,
-          "within_one": 0.3879,
-          "mae": 43.01,
-          "brier": 0.3629,
-          "brier_skill_vs_clim": -0.2097
+          "exact_hit": 0.1442,
+          "within_one": 0.3924,
+          "mae": 42.8,
+          "brier": 0.3588,
+          "brier_skill_vs_clim": -0.1904
         }
       },
       "promotion_decision": {
@@ -323,25 +323,25 @@
       },
       "changes": "Reference baseline.",
       "latest_performance_summary": {
-        "as_of": "2026-11-27",
+        "as_of": "2026-11-28",
         "short_0_7": {
           "n_pairs": 4516,
           "n_target_dates": 57,
           "sample_flag": "reportable",
-          "exact_hit": 0.1391,
+          "exact_hit": 0.1375,
           "within_one": 0.4378,
           "mae": 37.6,
-          "brier": 0.3287,
+          "brier": 0.3303,
           "brier_skill_vs_clim": 0.0
         },
         "outlook_8_30": {
           "n_pairs": 9379,
           "n_target_dates": 66,
           "sample_flag": "reportable",
-          "exact_hit": 0.1575,
+          "exact_hit": 0.155,
           "within_one": 0.4765,
-          "mae": 37.83,
-          "brier": 0.3,
+          "mae": 37.84,
+          "brier": 0.3014,
           "brier_skill_vs_clim": 0.0
         }
       },
@@ -401,26 +401,26 @@
       },
       "changes": "Reference baseline.",
       "latest_performance_summary": {
-        "as_of": "2026-11-27",
+        "as_of": "2026-11-28",
         "short_0_7": {
           "n_pairs": 4516,
           "n_target_dates": 57,
           "sample_flag": "reportable",
-          "exact_hit": 0.1344,
+          "exact_hit": 0.1329,
           "within_one": 0.4413,
           "mae": 37.32,
-          "brier": 0.3248,
-          "brier_skill_vs_clim": 0.0119
+          "brier": 0.3262,
+          "brier_skill_vs_clim": 0.0124
         },
         "outlook_8_30": {
           "n_pairs": 9379,
           "n_target_dates": 66,
           "sample_flag": "reportable",
-          "exact_hit": 0.1474,
+          "exact_hit": 0.1449,
           "within_one": 0.4666,
-          "mae": 37.56,
-          "brier": 0.2966,
-          "brier_skill_vs_clim": 0.0113
+          "mae": 37.55,
+          "brier": 0.2976,
+          "brier_skill_vs_clim": 0.0126
         }
       },
       "promotion_decision": {
@@ -475,26 +475,26 @@
       },
       "changes": "Recalibrates v1's score scale (v1 runs high: Good-or-better is over-called in late summer).",
       "latest_performance_summary": {
-        "as_of": "2026-11-27",
+        "as_of": "2026-11-28",
         "short_0_7": {
           "n_pairs": 4516,
           "n_target_dates": 57,
           "sample_flag": "reportable",
-          "exact_hit": 0.2179,
-          "within_one": 0.5848,
-          "mae": 32.1,
-          "brier": 0.2613,
-          "brier_skill_vs_clim": 0.2051
+          "exact_hit": 0.2194,
+          "within_one": 0.5875,
+          "mae": 32.0,
+          "brier": 0.2591,
+          "brier_skill_vs_clim": 0.2156
         },
         "outlook_8_30": {
           "n_pairs": 9379,
           "n_target_dates": 66,
           "sample_flag": "reportable",
-          "exact_hit": 0.1984,
-          "within_one": 0.599,
-          "mae": 35.02,
-          "brier": 0.2627,
-          "brier_skill_vs_clim": 0.1243
+          "exact_hit": 0.1939,
+          "within_one": 0.5965,
+          "mae": 35.03,
+          "brier": 0.2641,
+          "brier_skill_vs_clim": 0.1238
         }
       },
       "promotion_decision": {

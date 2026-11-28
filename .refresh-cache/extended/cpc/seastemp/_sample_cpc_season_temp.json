@@ -1,11 +1,11 @@
 {
- "cat": "Above",
+ "cat": "EC",
  "prob": 33.0,
  "record": {
-  "Fcst_Date": "2026-10-15",
-  "Valid_Seas": "NDJ 2026-2027",
+  "Fcst_Date": "2026-11-19",
+  "Valid_Seas": "DJF 2026-2027",
   "Prob": 33.0,
-  "Cat": "Above"
+  "Cat": "EC"
  },
- "shapefile": "cpc/seastemp/lead1_NDJ_temp.shp"
+ "shapefile": "cpc/seastemp/lead1_DJF_temp.shp"
 }

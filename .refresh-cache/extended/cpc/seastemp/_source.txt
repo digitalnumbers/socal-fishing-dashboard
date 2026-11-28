@@ -1,1 +1,1 @@
-https://ftp.cpc.ncep.noaa.gov/GIS/us_tempprcpfcst/seastemp_202610.zip
+https://ftp.cpc.ncep.noaa.gov/GIS/us_tempprcpfcst/seastemp_202611.zip
