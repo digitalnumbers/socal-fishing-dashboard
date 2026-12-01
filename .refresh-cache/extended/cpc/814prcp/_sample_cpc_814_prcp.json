@@ -1,12 +1,12 @@
 {
- "cat": "Above",
- "prob": 33.0,
+ "cat": "Normal",
+ "prob": 36.0,
  "record": {
-  "Fcst_Date": "2026-11-29",
-  "Start_Date": "2026-12-07",
-  "End_Date": "2026-12-13",
-  "Prob": 33.0,
-  "Cat": "Above"
+  "Fcst_Date": "2026-11-30",
+  "Start_Date": "2026-12-08",
+  "End_Date": "2026-12-14",
+  "Prob": 36.0,
+  "Cat": "Normal"
  },
- "shapefile": "cpc/814prcp/814prcp_20261129.shp"
+ "shapefile": "cpc/814prcp/814prcp_20261130.shp"
 }
