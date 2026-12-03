@@ -1,5 +1,1 @@
-year,window_oni,n_seasons,delta,current_oni,current_regime,window_months,zones_with_obs,observed_anom_f
-1997,2.37,1,0.08999999999999986,2.46,El Nino,12,,
-2015,2.59,1,0.1299999999999999,2.46,El Nino,12,9.0,2.2789756832909926
-1982,2.12,1,0.33999999999999986,2.46,El Nino,12,,
-2023,1.99,1,0.47,2.46,El Nino,12,9.0,0.2756340166243256
+year,window_oni,n_seasons,delta,current_oni,current_regime,window_months
