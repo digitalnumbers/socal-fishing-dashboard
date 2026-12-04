@@ -1,0 +1,2 @@
+raw_id,report_date,landing,boat,trip_type,trip_type_raw,trip_days,anglers,kept_json,released_json,tracked_fish,raw_text,source,source_url,fetched_at_utc,ingest_method,parser_version
+3f0f3d5e70a46704,2026-12-03,H&M,Tradition,twilight,1/2 Day Twilight,0.4,10,{},{},0,"Tradition H&M Landing San Diego, CA | 10 Anglers 1/2 Day Twilight | 25 Spiny Lobster, 140 Spiny Lobster Released",San Diego Fish Reports dock totals,https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-03,2026-12-04T22:42:46Z,daily_refresh,dock-trips-1
