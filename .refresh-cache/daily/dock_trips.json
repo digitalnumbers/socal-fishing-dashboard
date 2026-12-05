@@ -1,17 +1,9 @@
 {
- "collected_at_utc": "2026-12-04T22:39:44Z",
+ "collected_at_utc": "2026-12-05T22:25:17Z",
  "fetches": [
   {
-   "report_date": "2026-12-01",
-   "fetched_at_utc": "2026-12-04T22:42:44Z",
-   "ok": false,
-   "trips": [],
-   "error": "ValueError: requested 2026-12-01 but page reported 2026-11-30",
-   "method": "daily_refresh"
-  },
-  {
    "report_date": "2026-12-02",
-   "fetched_at_utc": "2026-12-04T22:42:45Z",
+   "fetched_at_utc": "2026-12-05T22:30:26Z",
    "ok": false,
    "trips": [],
    "error": "ValueError: requested 2026-12-02 but page reported 2026-11-30",
@@ -19,7 +11,7 @@
   },
   {
    "report_date": "2026-12-03",
-   "fetched_at_utc": "2026-12-04T22:42:46Z",
+   "fetched_at_utc": "2026-12-05T22:30:27Z",
    "ok": true,
    "trips": [
     {
@@ -43,10 +35,65 @@
   },
   {
    "report_date": "2026-12-04",
-   "fetched_at_utc": "2026-12-04T22:42:48Z",
-   "ok": false,
-   "trips": [],
-   "error": "ValueError: requested 2026-12-04 but page reported 2026-12-03",
+   "fetched_at_utc": "2026-12-05T22:30:29Z",
+   "ok": true,
+   "trips": [
+    {
+     "report_date": "2026-12-04",
+     "landing": "Point Loma",
+     "boat": "Daily Double",
+     "trip_type": "half_day",
+     "trip_type_raw": "1/2 Day AM",
+     "trip_days": 0.5,
+     "anglers": 28,
+     "kept_json": "{\"sand_bass\": 5}",
+     "released_json": "{\"sand_bass\": 15}",
+     "tracked_fish": 20,
+     "raw_text": "Daily Double Point Loma Sportfishing San Diego, CA | 28 Anglers 1/2 Day AM | 5 Barred Sand Bass, 1 Sculpin, 15 Barred Sand Bass Released",
+     "source": "San Diego Fish Reports dock totals",
+     "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-04"
+    }
+   ],
+   "error": null,
+   "method": "daily_refresh"
+  },
+  {
+   "report_date": "2026-12-05",
+   "fetched_at_utc": "2026-12-05T22:30:30Z",
+   "ok": true,
+   "trips": [
+    {
+     "report_date": "2026-12-05",
+     "landing": "H&M",
+     "boat": "Premier",
+     "trip_type": "half_day",
+     "trip_type_raw": "1/2 Day AM",
+     "trip_days": 0.5,
+     "anglers": 27,
+     "kept_json": "{\"bonito\": 13, \"california_halibut\": 1, \"rockfish\": 5, \"sand_bass\": 4, \"yellowtail\": 2}",
+     "released_json": "{}",
+     "tracked_fish": 25,
+     "raw_text": "Premier H&M Landing San Diego, CA | 27 Anglers 1/2 Day AM | 4 Sand Bass, 1 Halibut, 2 Yellowtail, 13 Bonito, 5 Rockfish",
+     "source": "San Diego Fish Reports dock totals",
+     "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-05"
+    },
+    {
+     "report_date": "2026-12-05",
+     "landing": "H&M",
+     "boat": "Tradition",
+     "trip_type": "twilight",
+     "trip_type_raw": "1/2 Day Twilight",
+     "trip_days": 0.4,
+     "anglers": 10,
+     "kept_json": "{}",
+     "released_json": "{}",
+     "tracked_fish": 0,
+     "raw_text": "Tradition H&M Landing San Diego, CA | 10 Anglers 1/2 Day Twilight | 36 Spiny Lobster, 5 Rock Crab, 126 Spiny Lobster Released",
+     "source": "San Diego Fish Reports dock totals",
+     "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-05"
+    }
+   ],
+   "error": null,
    "method": "daily_refresh"
   }
  ]
