@@ -293,3 +293,7 @@ report_date,fetched_at_utc,ingest_method,ok,n_trips,raw_ids,error
 2026-12-03,2026-12-05T22:30:27Z,daily_refresh,True,1,3f0f3d5e70a46704,
 2026-12-04,2026-12-05T22:30:29Z,daily_refresh,True,1,89a3ba2fd51c2ddd,
 2026-12-05,2026-12-05T22:30:30Z,daily_refresh,True,2,0fbb123e54f74ef4;b1244702e86351c4,
+2026-12-03,2026-12-06T22:27:29Z,daily_refresh,True,1,3f0f3d5e70a46704,
+2026-12-04,2026-12-06T22:27:30Z,daily_refresh,True,1,89a3ba2fd51c2ddd,
+2026-12-05,2026-12-06T22:27:31Z,daily_refresh,True,9,805ee01e694cd966;da2e214c2f70f855;9bc9f3827af81e0a;0fbb123e54f74ef4;28771758532acf74;b1244702e86351c4;726f6017ae4b1948;7b68a81941c2b74d;e9bb3f96e16b7cfc,
+2026-12-06,2026-12-06T22:27:32Z,daily_refresh,False,0,,ValueError: requested 2026-12-06 but page reported 2026-12-05

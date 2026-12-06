@@ -1,10 +1,11 @@
 {
   "ok": true,
-  "local_date": "2026-12-05",
+  "local_date": "2026-12-06",
   "promoted": true,
   "source_summary": {
-    "fresh": 39,
-    "failed": 2,
-    "not_due": 3
+    "fresh": 26,
+    "failed": 11,
+    "not_due": 6,
+    "delayed": 1
   }
 }
