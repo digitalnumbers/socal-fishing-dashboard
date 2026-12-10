@@ -1,9 +1,9 @@
 species_id,species,n_days,spearman_rho,pearson_r,spearman_rho_raw_cpue,mean_cpue_per_angler_day,mean_score,total_fish,total_anglers
-white_seabass,White Seabass,5,0.9,0.606,0.9,0.186,25.8,20,413
-yellowtail,California Yellowtail,6,0.886,0.719,0.771,0.218,93.2,100,605
-rockfish,Rockfish Complex,6,0.6,0.782,0.657,0.433,28.6,119,365
-bonito,Pacific Bonito,7,-0.036,-0.614,0.107,0.826,94.7,649,1262
-sand_bass,Barred Sand Bass,5,-0.1,-0.027,0.3,0.272,86.9,148,957
-barracuda,California Barracuda,5,-0.1,-0.127,0.3,1.147,89.5,277,531
-calico_bass,Calico Bass (Kelp Bass),6,-0.6,-0.693,-0.6,0.815,93.0,242,856
-yellowfin_tuna,Yellowfin Tuna,7,-0.786,-0.789,-0.464,4.73,82.6,1880,1002
+white_seabass,White Seabass,6,0.943,0.561,0.943,0.309,28.4,29,431
+yellowtail,California Yellowtail,7,0.714,0.357,0.607,0.425,93.0,105,611
+rockfish,Rockfish Complex,5,0.6,0.782,0.7,0.399,27.7,107,325
+bonito,Pacific Bonito,6,0.086,-0.516,0.429,0.911,93.9,634,1168
+sand_bass,Barred Sand Bass,6,-0.086,-0.204,0.2,0.358,85.5,158,981
+barracuda,California Barracuda,6,-0.086,-0.059,0.257,0.988,89.2,279,552
+calico_bass,Calico Bass (Kelp Bass),7,-0.536,-0.514,-0.536,1.037,92.2,258,868
+yellowfin_tuna,Yellowfin Tuna,7,-0.75,-0.789,-0.5,5.045,80.3,2065,953
