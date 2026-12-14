@@ -237,32 +237,32 @@
       "training_window": "none - expert/literature-specified weights and response curves; not fitted to catch data",
       "evaluation_window": {
         "target_dates_from": "2026-08-14",
-        "target_dates_to": "2026-12-12",
-        "issuances": 68,
+        "target_dates_to": "2026-12-13",
+        "issuances": 69,
         "method": "rolling-origin walk-forward over as-issued ledger records"
       },
       "changes": "Initial production model, preserved unchanged as champion Model v1.",
       "latest_performance_summary": {
-        "as_of": "2026-12-12",
+        "as_of": "2026-12-13",
         "short_0_7": {
-          "n_pairs": 5009,
-          "n_target_dates": 68,
+          "n_pairs": 5075,
+          "n_target_dates": 69,
           "sample_flag": "reportable",
-          "exact_hit": 0.2148,
-          "within_one": 0.5344,
-          "mae": 35.68,
+          "exact_hit": 0.2132,
+          "within_one": 0.5336,
+          "mae": 35.71,
           "brier": 0.324,
-          "brier_skill_vs_clim": 0.0067
+          "brier_skill_vs_clim": 0.0058
         },
         "outlook_8_30": {
-          "n_pairs": 11277,
-          "n_target_dates": 77,
+          "n_pairs": 11508,
+          "n_target_dates": 78,
           "sample_flag": "reportable",
-          "exact_hit": 0.1416,
-          "within_one": 0.3931,
-          "mae": 42.17,
-          "brier": 0.3585,
-          "brier_skill_vs_clim": -0.2165
+          "exact_hit": 0.143,
+          "within_one": 0.3934,
+          "mae": 42.13,
+          "brier": 0.3581,
+          "brier_skill_vs_clim": -0.2168
         }
       },
       "promotion_decision": {
@@ -317,31 +317,31 @@
       "training_window": "MUR 2015-2026, CO-OPS 2015-2026, NDBC 2003-2026 climatologies",
       "evaluation_window": {
         "target_dates_from": "2026-08-14",
-        "target_dates_to": "2026-12-12",
-        "issuances": 68,
+        "target_dates_to": "2026-12-13",
+        "issuances": 69,
         "method": "rolling-origin walk-forward over as-issued ledger records"
       },
       "changes": "Reference baseline.",
       "latest_performance_summary": {
-        "as_of": "2026-12-12",
+        "as_of": "2026-12-13",
         "short_0_7": {
-          "n_pairs": 5009,
-          "n_target_dates": 68,
+          "n_pairs": 5075,
+          "n_target_dates": 69,
           "sample_flag": "reportable",
-          "exact_hit": 0.1481,
-          "within_one": 0.46,
-          "mae": 36.89,
-          "brier": 0.3262,
+          "exact_hit": 0.1498,
+          "within_one": 0.4631,
+          "mae": 36.82,
+          "brier": 0.3259,
           "brier_skill_vs_clim": 0.0
         },
         "outlook_8_30": {
-          "n_pairs": 11277,
-          "n_target_dates": 77,
+          "n_pairs": 11508,
+          "n_target_dates": 78,
           "sample_flag": "reportable",
-          "exact_hit": 0.1703,
-          "within_one": 0.5088,
-          "mae": 36.56,
-          "brier": 0.2947,
+          "exact_hit": 0.1724,
+          "within_one": 0.5114,
+          "mae": 36.47,
+          "brier": 0.2943,
           "brier_skill_vs_clim": 0.0
         }
       },
@@ -395,32 +395,32 @@
       "training_window": "ENSO composites 2015-2026 MUR anomalies",
       "evaluation_window": {
         "target_dates_from": "2026-08-14",
-        "target_dates_to": "2026-12-12",
-        "issuances": 68,
+        "target_dates_to": "2026-12-13",
+        "issuances": 69,
         "method": "rolling-origin walk-forward over as-issued ledger records"
       },
       "changes": "Reference baseline.",
       "latest_performance_summary": {
-        "as_of": "2026-12-12",
+        "as_of": "2026-12-13",
         "short_0_7": {
-          "n_pairs": 5009,
-          "n_target_dates": 68,
+          "n_pairs": 5075,
+          "n_target_dates": 69,
           "sample_flag": "reportable",
-          "exact_hit": 0.1443,
-          "within_one": 0.4706,
-          "mae": 36.6,
-          "brier": 0.3213,
-          "brier_skill_vs_clim": 0.015
+          "exact_hit": 0.146,
+          "within_one": 0.4751,
+          "mae": 36.54,
+          "brier": 0.3209,
+          "brier_skill_vs_clim": 0.0153
         },
         "outlook_8_30": {
-          "n_pairs": 11277,
-          "n_target_dates": 77,
+          "n_pairs": 11508,
+          "n_target_dates": 78,
           "sample_flag": "reportable",
-          "exact_hit": 0.1603,
-          "within_one": 0.5142,
-          "mae": 36.22,
-          "brier": 0.2903,
-          "brier_skill_vs_clim": 0.0149
+          "exact_hit": 0.1626,
+          "within_one": 0.5203,
+          "mae": 36.12,
+          "brier": 0.2898,
+          "brier_skill_vs_clim": 0.0153
         }
       },
       "promotion_decision": {
@@ -469,32 +469,32 @@
       "training_window": "expanding window of labels available before each issuance",
       "evaluation_window": {
         "target_dates_from": "2026-08-14",
-        "target_dates_to": "2026-12-12",
-        "issuances": 68,
+        "target_dates_to": "2026-12-13",
+        "issuances": 69,
         "method": "rolling-origin walk-forward over as-issued ledger records"
       },
       "changes": "Recalibrates v1's score scale (v1 runs high: Good-or-better is over-called in late summer).",
       "latest_performance_summary": {
-        "as_of": "2026-12-12",
+        "as_of": "2026-12-13",
         "short_0_7": {
-          "n_pairs": 5009,
-          "n_target_dates": 68,
+          "n_pairs": 5075,
+          "n_target_dates": 69,
           "sample_flag": "reportable",
-          "exact_hit": 0.228,
-          "within_one": 0.5981,
-          "mae": 31.42,
-          "brier": 0.259,
-          "brier_skill_vs_clim": 0.206
+          "exact_hit": 0.2296,
+          "within_one": 0.6006,
+          "mae": 31.38,
+          "brier": 0.258,
+          "brier_skill_vs_clim": 0.2083
         },
         "outlook_8_30": {
-          "n_pairs": 11277,
-          "n_target_dates": 77,
+          "n_pairs": 11508,
+          "n_target_dates": 78,
           "sample_flag": "reportable",
-          "exact_hit": 0.2024,
-          "within_one": 0.6305,
-          "mae": 33.86,
-          "brier": 0.2592,
-          "brier_skill_vs_clim": 0.1205
+          "exact_hit": 0.2031,
+          "within_one": 0.6343,
+          "mae": 33.8,
+          "brier": 0.2587,
+          "brier_skill_vs_clim": 0.121
         }
       },
       "promotion_decision": {

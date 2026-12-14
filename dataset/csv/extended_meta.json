@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-13T06:04:15.780491+00:00",
- "today": "2026-12-12",
- "near_term_last_date": "2026-12-18",
- "extended_from": "2026-12-19",
- "extended_to": "2027-01-11",
+ "built_utc": "2026-12-14T06:03:01.965180+00:00",
+ "today": "2026-12-13",
+ "near_term_last_date": "2026-12-19",
+ "extended_from": "2026-12-20",
+ "extended_to": "2027-01-12",
  "horizon_days": 30,
  "extended_rows": 216,
  "extended_score_rows": 1392,
@@ -18,11 +18,11 @@
    "prob": 36.0,
    "signal_f": 0.0,
    "confidence": 0.0,
-   "issued": "2026-12-12",
-   "valid_from": "2026-12-20",
-   "valid_to": "2026-12-26",
+   "issued": "2026-12-13",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27",
    "valid_label": "",
-   "shapefile": "cpc/814temp/814temp_20261212.shp"
+   "shapefile": "cpc/814temp/814temp_20261213.shp"
   },
   "cpc_814_prcp": {
    "product": "cpc_814_prcp",
@@ -31,11 +31,11 @@
    "prob": 40.0,
    "signal_f": 0.0,
    "confidence": 0.1,
-   "issued": "2026-12-12",
-   "valid_from": "2026-12-20",
-   "valid_to": "2026-12-26",
+   "issued": "2026-12-13",
+   "valid_from": "2026-12-21",
+   "valid_to": "2026-12-27",
    "valid_label": "",
-   "shapefile": "cpc/814prcp/814prcp_20261212.shp"
+   "shapefile": "cpc/814prcp/814prcp_20261213.shp"
   },
   "cpc_wk34_temp": {
    "product": "cpc_wk34_temp",
@@ -90,7 +90,7 @@
    "shapefile": "cpc/seastemp/lead1_DJF_temp.shp"
   }
  },
- "model_horizon_last_date": "2026-12-27",
+ "model_horizon_last_date": "2026-12-28",
  "tiers": [
   {
    "tier": 1,
