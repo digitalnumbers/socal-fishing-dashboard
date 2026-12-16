@@ -2234,6 +2234,38 @@
       },
       "forecast_changes": 1740,
       "live_model_changed": false
+    },
+    {
+      "run_utc": "2026-12-16T22:44:36Z",
+      "local_date": "2026-12-16",
+      "mode": "live",
+      "warnings": [],
+      "outcomes_ingest": {
+        "pages": 4,
+        "pages_ok": 4,
+        "new_trip_versions": 12
+      },
+      "issuance": {
+        "issuance_id": "2026-12-16T1444PT_v1",
+        "issue_utc": "2026-12-16T22:44:36Z",
+        "n_rows": 1798,
+        "file": "2026-12/2026-12-16T1444PT_v1.csv.gz"
+      },
+      "labels": {
+        "rows": 2959,
+        "labelled": 1599,
+        "final": 1585,
+        "provisional": 14
+      },
+      "evaluation": {
+        "pairs": 16954,
+        "issuances": 71,
+        "challengers": {
+          "v1.1-cal": "do_not_promote"
+        }
+      },
+      "forecast_changes": 1624,
+      "live_model_changed": false
     }
   ]
 }
