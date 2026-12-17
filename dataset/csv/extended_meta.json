@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-16T22:44:11.203488+00:00",
- "today": "2026-12-16",
- "near_term_last_date": "2026-12-22",
- "extended_from": "2026-12-23",
- "extended_to": "2027-01-15",
+ "built_utc": "2026-12-17T19:52:26.142502+00:00",
+ "today": "2026-12-17",
+ "near_term_last_date": "2026-12-23",
+ "extended_from": "2026-12-24",
+ "extended_to": "2027-01-16",
  "horizon_days": 30,
  "extended_rows": 216,
  "extended_score_rows": 1392,
@@ -90,7 +90,7 @@
    "shapefile": "cpc/seastemp/lead1_DJF_temp.shp"
   }
  },
- "model_horizon_last_date": "2026-12-31",
+ "model_horizon_last_date": "2027-01-01",
  "tiers": [
   {
    "tier": 1,
