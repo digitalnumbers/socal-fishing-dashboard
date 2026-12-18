@@ -2817,3 +2817,16 @@ date,landing,boat,trip_type,anglers,species_id,kept,released,zone_hint,source_ur
 2026-12-16,Seaforth,New,half_day,7,bonito,2,0,offshore,https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-17,0.5,0.2857142857142857,0.5714285714285714
 2026-12-16,Seaforth,Sea Watch,three_quarter_day,35,yellowfin_tuna,42,0,offshore,https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-17,0.75,1.2,1.6
 2026-12-16,Seaforth,San Diego,full_day,37,yellowfin_tuna,186,0,point loma kelp,https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-17,1.0,5.027027027027027,5.027027027027027
+2026-12-17,Fishermans,"Dolphin Fisherman's Landing San Diego, CA",three_quarter_day,43,yellowtail,1,0,offshore,https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-18,0.75,0.023255813953488372,0.031007751937984496
+2026-12-17,Fishermans,"Dolphin Fisherman's Landing San Diego, CA",three_quarter_day,43,yellowfin_tuna,25,0,offshore,https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-18,0.75,0.5813953488372093,0.7751937984496124
+2026-12-17,H&M,Malihini,three_quarter_day,30,yellowfin_tuna,71,0,offshore,https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-18,0.75,2.3666666666666667,3.1555555555555554
+2026-12-17,Seaforth,New,half_day,15,sand_bass,6,0,offshore,https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-18,0.5,0.4,0.8
+2026-12-17,Seaforth,New,half_day,15,yellowtail,1,0,offshore,https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-18,0.5,0.06666666666666667,0.13333333333333333
+2026-12-17,Seaforth,New,half_day,15,calico_bass,5,0,offshore,https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-18,0.5,0.3333333333333333,0.6666666666666666
+2026-12-17,Seaforth,New,half_day,15,bonito,5,0,offshore,https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-18,0.5,0.3333333333333333,0.6666666666666666
+2026-12-17,Seaforth,New,half_day,15,white_seabass,1,0,offshore,https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-18,0.5,0.06666666666666667,0.13333333333333333
+2026-12-17,Seaforth,New,half_day,20,sand_bass,4,0,offshore,https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-18,0.5,0.2,0.4
+2026-12-17,Seaforth,New,half_day,20,barracuda,6,0,offshore,https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-18,0.5,0.3,0.6
+2026-12-17,Seaforth,New,half_day,20,calico_bass,23,40,offshore,https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-18,0.5,1.15,2.3
+2026-12-17,Seaforth,Sea Watch,three_quarter_day,35,yellowfin_tuna,28,0,offshore,https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-18,0.75,0.8,1.0666666666666667
+2026-12-17,Seaforth,San Diego,full_day,36,yellowfin_tuna,39,0,point loma kelp,https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-18,1.0,1.0833333333333333,1.0833333333333333

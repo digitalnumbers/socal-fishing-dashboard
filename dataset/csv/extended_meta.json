@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-17T19:52:26.142502+00:00",
- "today": "2026-12-17",
- "near_term_last_date": "2026-12-23",
- "extended_from": "2026-12-24",
- "extended_to": "2027-01-16",
+ "built_utc": "2026-12-18T23:48:46.538269+00:00",
+ "today": "2026-12-18",
+ "near_term_last_date": "2026-12-24",
+ "extended_from": "2026-12-25",
+ "extended_to": "2027-01-17",
  "horizon_days": 30,
  "extended_rows": 216,
  "extended_score_rows": 1392,
@@ -18,24 +18,24 @@
    "prob": 50.0,
    "signal_f": 0.401,
    "confidence": 0.25,
-   "issued": "2026-12-16",
-   "valid_from": "2026-12-24",
-   "valid_to": "2026-12-30",
+   "issued": "2026-12-18",
+   "valid_from": "2026-12-26",
+   "valid_to": "2027-01-01",
    "valid_label": "",
-   "shapefile": "cpc/814temp/814temp_20261216.shp"
+   "shapefile": "cpc/814temp/814temp_20261218.shp"
   },
   "cpc_814_prcp": {
    "product": "cpc_814_prcp",
    "kind": "precipitation",
    "cat": "Above",
-   "prob": 33.0,
+   "prob": 50.0,
    "signal_f": 0.0,
-   "confidence": 0.0,
-   "issued": "2026-12-16",
-   "valid_from": "2026-12-24",
-   "valid_to": "2026-12-30",
+   "confidence": 0.25,
+   "issued": "2026-12-18",
+   "valid_from": "2026-12-26",
+   "valid_to": "2027-01-01",
    "valid_label": "",
-   "shapefile": "cpc/814prcp/814prcp_20261216.shp"
+   "shapefile": "cpc/814prcp/814prcp_20261218.shp"
   },
   "cpc_wk34_temp": {
    "product": "cpc_wk34_temp",
@@ -90,7 +90,7 @@
    "shapefile": "cpc/seastemp/lead1_DJF_temp.shp"
   }
  },
- "model_horizon_last_date": "2027-01-01",
+ "model_horizon_last_date": "2027-01-02",
  "tiers": [
   {
    "tier": 1,
