@@ -1,115 +1,197 @@
 {
-  "collected_at_utc": "2026-12-19T19:12:13Z",
+  "collected_at_utc": "2026-12-20T19:25:48Z",
   "sources": [
     {
-      "url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-19",
+      "url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-20",
       "name": "San Diego Fish Reports dock totals",
       "fetched_ok": true,
-      "notes": "parsed as report date 2026-12-18"
+      "notes": "parsed as report date 2026-12-19"
     }
   ],
   "reports": [
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "landing": "Fishermans",
       "boat": "Dolphin Fisherman's Landing San Diego, CA",
       "trip_type": "three_quarter_day",
       "trip_type_raw": "3/4 Day",
-      "anglers": 42,
+      "anglers": 44,
       "zone_hint": "offshore",
       "catch": {
-        "yellowfin_tuna": 107
+        "yellowfin_tuna": 37
       },
       "released": {},
-      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-19",
-      "raw_text": "Dolphin Fisherman's Landing San Diego, CA | 42 Anglers 3/4 Day | 34 Skipjack Tuna, 107 Yellowfin Tuna"
+      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-20",
+      "raw_text": "Dolphin Fisherman's Landing San Diego, CA | 44 Anglers 3/4 Day | 39 Skipjack Tuna, 37 Yellowfin Tuna (up to 30 pounds)"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
+      "landing": "H&M",
+      "boat": "Premier",
+      "trip_type": "half_day",
+      "trip_type_raw": "1/2 Day AM",
+      "anglers": 17,
+      "zone_hint": "offshore",
+      "catch": {
+        "sand_bass": 12,
+        "calico_bass": 7,
+        "white_seabass": 1
+      },
+      "released": {},
+      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-20",
+      "raw_text": "Premier H&M Landing San Diego, CA | 17 Anglers 1/2 Day AM | 12 Sand Bass, 7 Calico Bass, 5 Whitefish, 1 White Seabass"
+    },
+    {
+      "date": "2026-12-19",
       "landing": "H&M",
       "boat": "Electra",
       "trip_type": "full_day",
-      "trip_type_raw": "Full Day",
-      "anglers": 24,
-      "zone_hint": "point loma kelp",
+      "trip_type_raw": "Full Day Offshore",
+      "anglers": 30,
+      "zone_hint": "offshore",
       "catch": {
-        "dorado": 1,
-        "yellowfin_tuna": 10
+        "yellowfin_tuna": 82
       },
       "released": {},
-      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-19",
-      "raw_text": "Electra H&M Landing San Diego, CA | 24 Anglers Full Day | 1 Dorado, 15 Skipjack Tuna, 10 Yellowfin Tuna"
+      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-20",
+      "raw_text": "Electra H&M Landing San Diego, CA | 30 Anglers Full Day Offshore | 6 Skipjack Tuna, 82 Yellowfin Tuna"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "landing": "H&M",
       "boat": "Malihini",
       "trip_type": "full_day",
-      "trip_type_raw": "Full Day",
-      "anglers": 25,
-      "zone_hint": "point loma kelp",
+      "trip_type_raw": "Full Day Offshore",
+      "anglers": 26,
+      "zone_hint": "offshore",
       "catch": {
-        "dorado": 1,
-        "yellowfin_tuna": 51
+        "yellowfin_tuna": 63
       },
       "released": {},
-      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-19",
-      "raw_text": "Malihini H&M Landing San Diego, CA | 25 Anglers Full Day | 1 Dorado, 4 Skipjack Tuna, 51 Yellowfin Tuna"
+      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-20",
+      "raw_text": "Malihini H&M Landing San Diego, CA | 26 Anglers Full Day Offshore | 6 Skipjack Tuna, 63 Yellowfin Tuna"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
+      "landing": "H&M",
+      "boat": "Sea Adventure 80",
+      "trip_type": "full_day",
+      "trip_type_raw": "Full Day Offshore",
+      "anglers": 30,
+      "zone_hint": "offshore",
+      "catch": {
+        "dorado": 1,
+        "yellowfin_tuna": 150
+      },
+      "released": {},
+      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-20",
+      "raw_text": "Sea Adventure 80 H&M Landing San Diego, CA | 30 Anglers Full Day Offshore | 1 Dorado, 25 Skipjack Tuna, 150 Yellowfin Tuna"
+    },
+    {
+      "date": "2026-12-19",
+      "landing": "H&M",
+      "boat": "Blue Horizon Oceanside Sea Center Oceanside, CA",
+      "trip_type": "half_day",
+      "trip_type_raw": "1/2 Day AM",
+      "anglers": 23,
+      "zone_hint": "offshore",
+      "catch": {
+        "sand_bass": 12,
+        "yellowtail": 1,
+        "calico_bass": 15
+      },
+      "released": {},
+      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-20",
+      "raw_text": "Blue Horizon Oceanside Sea Center Oceanside, CA | 23 Anglers 1/2 Day AM | 12 Sand Bass, 1 Yellowtail, 15 Calico Bass"
+    },
+    {
+      "date": "2026-12-19",
       "landing": "H&M",
       "boat": "Chubasco II Oceanside Sea Center Oceanside, CA",
       "trip_type": "three_quarter_day",
       "trip_type_raw": "3/4 Day",
-      "anglers": 21,
+      "anglers": 24,
       "zone_hint": "offshore",
       "catch": {
-        "sand_bass": 12,
-        "barracuda": 8,
-        "california_halibut": 2,
-        "sheephead": 1,
-        "yellowtail": 3,
-        "calico_bass": 3,
-        "bonito": 62
+        "sand_bass": 6,
+        "bonito": 22
       },
       "released": {},
-      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-19",
-      "raw_text": "Chubasco II Oceanside Sea Center Oceanside, CA | 21 Anglers 3/4 Day | 12 Sand Bass, 8 Barracuda, 2 Halibut, 1 Sheephead, 3 Yellowtail, 3 Calico Bass, 25 Whitefish, 62 Bonito"
+      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-20",
+      "raw_text": "Chubasco II Oceanside Sea Center Oceanside, CA | 24 Anglers 3/4 Day | 6 Sand Bass, 44 Whitefish, 22 Bonito"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
+      "landing": "Point Loma",
+      "boat": "",
+      "trip_type": "three_quarter_day",
+      "trip_type_raw": "3/4 Day",
+      "anglers": 20,
+      "zone_hint": "offshore",
+      "catch": {
+        "dorado": 1,
+        "yellowfin_tuna": 42
+      },
+      "released": {},
+      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-20",
+      "raw_text": "Point Loma Point Loma Sportfishing San Diego, CA | 20 Anglers 3/4 Day | 1 Dorado, 15 Skipjack Tuna, 42 Yellowfin Tuna"
+    },
+    {
+      "date": "2026-12-19",
+      "landing": "Seaforth",
+      "boat": "New",
+      "trip_type": "half_day",
+      "trip_type_raw": "1/2 Day AM",
+      "anglers": 34,
+      "zone_hint": "offshore",
+      "catch": {
+        "sand_bass": 4,
+        "barracuda": 1,
+        "sheephead": 2,
+        "yellowtail": 1,
+        "calico_bass": 50,
+        "bonito": 3
+      },
+      "released": {},
+      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-20",
+      "raw_text": "New Seaforth Seaforth Sportfishing San Diego, CA | 34 Anglers 1/2 Day AM | 4 Sand Bass, 1 Barracuda, 2 Sheephead, 1 Yellowtail, 50 Calico Bass, 1 Whitefish, 3 Bonito"
+    },
+    {
+      "date": "2026-12-19",
       "landing": "Seaforth",
       "boat": "New",
       "trip_type": "half_day",
       "trip_type_raw": "1/2 Day PM",
-      "anglers": 9,
+      "anglers": 32,
       "zone_hint": "offshore",
       "catch": {
-        "sheephead": 1,
-        "calico_bass": 45
+        "sand_bass": 9,
+        "barracuda": 8,
+        "calico_bass": 30,
+        "bonito": 7,
+        "white_seabass": 1
       },
       "released": {},
-      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-19",
-      "raw_text": "New Seaforth Seaforth Sportfishing San Diego, CA | 9 Anglers 1/2 Day PM | 1 Sheephead, 45 Calico Bass, 3 Whitefish"
+      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-20",
+      "raw_text": "New Seaforth Seaforth Sportfishing San Diego, CA | 32 Anglers 1/2 Day PM | 9 Sand Bass, 8 Barracuda, 2 Sculpin, 30 Calico Bass, 1 Whitefish, 7 Bonito, 1 White Seabass"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "landing": "Seaforth",
       "boat": "Sea Watch",
       "trip_type": "three_quarter_day",
       "trip_type_raw": "3/4 Day",
-      "anglers": 35,
+      "anglers": 36,
       "zone_hint": "offshore",
       "catch": {
-        "yellowfin_tuna": 5
+        "yellowfin_tuna": 37
       },
       "released": {},
-      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-19",
-      "raw_text": "Sea Watch Seaforth Sportfishing San Diego, CA | 35 Anglers 3/4 Day | 4 Skipjack Tuna, 5 Yellowfin Tuna"
+      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-20",
+      "raw_text": "Sea Watch Seaforth Sportfishing San Diego, CA | 36 Anglers 3/4 Day | 2 Skipjack Tuna, 37 Yellowfin Tuna"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "landing": "Seaforth",
       "boat": "San Diego",
       "trip_type": "full_day",
@@ -117,12 +199,11 @@
       "anglers": 36,
       "zone_hint": "offshore",
       "catch": {
-        "dorado": 1,
-        "yellowfin_tuna": 164
+        "yellowfin_tuna": 55
       },
       "released": {},
-      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-19",
-      "raw_text": "San Diego Seaforth Sportfishing San Diego, CA | 36 Anglers Full Day Offshore | 1 Dorado, 160 Skipjack Tuna, 164 Yellowfin Tuna"
+      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-20",
+      "raw_text": "San Diego Seaforth Sportfishing San Diego, CA | 36 Anglers Full Day Offshore | 95 Skipjack Tuna, 55 Yellowfin Tuna"
     }
   ],
   "coverage_notes": "This raw cache contains only the successfully parsed report date. The builder replaces that date and preserves all prior canonical rows."

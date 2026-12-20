@@ -337,3 +337,7 @@ report_date,fetched_at_utc,ingest_method,ok,n_trips,raw_ids,error
 2026-12-17,2026-12-19T19:14:57Z,daily_refresh,True,7,84352e8f8c6dee14;abe9efd0cf00c739;3fdd59a367084a5f;17d2f18193926c4e;b9974cbd6bd5cf06;bcef47f295379bd5;3dda39b5bdcac172,
 2026-12-18,2026-12-19T19:14:58Z,daily_refresh,True,7,76f60700e9e86cdc;9c165624887c6b14;e7d239fa210b6b3b;3fc440c3bfdc7c51;eeaa6dcd0b0476f5;45d0be9e0c7a0f67;abb9a18d783d1ea0,
 2026-12-19,2026-12-19T19:14:59Z,daily_refresh,False,0,,ValueError: requested 2026-12-19 but page reported 2026-12-18
+2026-12-17,2026-12-20T19:28:07Z,daily_refresh,True,7,84352e8f8c6dee14;abe9efd0cf00c739;3fdd59a367084a5f;17d2f18193926c4e;b9974cbd6bd5cf06;bcef47f295379bd5;3dda39b5bdcac172,
+2026-12-18,2026-12-20T19:28:09Z,daily_refresh,True,7,76f60700e9e86cdc;9c165624887c6b14;e7d239fa210b6b3b;3fc440c3bfdc7c51;eeaa6dcd0b0476f5;45d0be9e0c7a0f67;abb9a18d783d1ea0,
+2026-12-19,2026-12-20T19:28:10Z,daily_refresh,True,13,c09b94c08187c1a9;fc8908811edbd8b7;83c137ffb4179893;1f267f36cd9d9f14;ecdf05b701969468;c9ea75827f74dd86;c965c5f70dd5a5ce;99e3434b34b4ee5a;5eaa476d2be22676;2e5ecd39c6dbbda7;0c53a1d83513d81c;e69f58ddfdfc574e;02c51a67fa436bd7,
+2026-12-20,2026-12-20T19:28:12Z,daily_refresh,False,0,,ValueError: requested 2026-12-20 but page reported 2026-12-19
