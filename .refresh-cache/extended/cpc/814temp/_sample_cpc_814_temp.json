@@ -2,11 +2,11 @@
  "cat": "Above",
  "prob": 60.0,
  "record": {
-  "Fcst_Date": "2026-12-21",
-  "Start_Date": "2026-12-29",
-  "End_Date": "2027-01-04",
+  "Fcst_Date": "2026-12-22",
+  "Start_Date": "2026-12-30",
+  "End_Date": "2027-01-05",
   "Prob": 60.0,
   "Cat": "Above"
  },
- "shapefile": "cpc/814temp/814temp_20261221.shp"
+ "shapefile": "cpc/814temp/814temp_20261222.shp"
 }
