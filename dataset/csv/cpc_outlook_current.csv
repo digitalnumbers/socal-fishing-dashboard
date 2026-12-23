@@ -1,6 +1,6 @@
 product,kind,cat,prob,signal_f,confidence,issued,valid_from,valid_to,valid_label,shapefile
-cpc_814_temp,temperature,Above,60.0,0.64,0.4,2026-12-22,2026-12-30,2027-01-05,,cpc/814temp/814temp_20261222.shp
-cpc_814_prcp,precipitation,Above,70.0,0.0,0.55,2026-12-22,2026-12-30,2027-01-05,,cpc/814prcp/814prcp_20261222.shp
+cpc_814_temp,temperature,Above,50.0,0.401,0.25,2026-12-23,2026-12-31,2027-01-06,,cpc/814temp/814temp_20261223.shp
+cpc_814_prcp,precipitation,Above,70.0,0.0,0.55,2026-12-23,2026-12-31,2027-01-06,,cpc/814prcp/814prcp_20261223.shp
 cpc_wk34_temp,temperature,Above,33.0,0.0,0.0,2026-12-18,2027-01-02,2027-01-15,,cpc/wk34temp/wk34temp_20261218.shp
 cpc_wk34_prcp,precipitation,Above,50.0,0.0,0.25,2026-12-18,2027-01-02,2027-01-15,,cpc/wk34prcp/wk34prcp_20261218.shp
 cpc_month_temp,temperature,Above,40.0,0.08,0.1,2026-11-19,,,Dec 2026,cpc/seastemp/lead14_Dec_temp.shp
