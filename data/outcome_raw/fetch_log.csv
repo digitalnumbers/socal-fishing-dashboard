@@ -357,3 +357,7 @@ report_date,fetched_at_utc,ingest_method,ok,n_trips,raw_ids,error
 2026-12-22,2026-12-24T20:48:37Z,daily_refresh,False,0,,ValueError: dock parser produced zero boat trips
 2026-12-23,2026-12-24T20:48:38Z,daily_refresh,True,14,169f503042659bda;c4b8bff27189dc3f;a229eb245c37ddd5;a44f9485be023724;9894b6f95a6d36da;1b559b1498115e87;1cc8bbc0109eac66;7ffe6c3d052e029c;22b1fdd071025724;4fe1cdb453e30166;f12da42877e87bf3;df09a5fd9f6dd512;ec320b2deeef4668;2fc71f653d2085f4,
 2026-12-24,2026-12-24T20:48:40Z,daily_refresh,False,0,,ValueError: requested 2026-12-24 but page reported 2026-12-23
+2026-12-22,2026-12-25T20:46:57Z,daily_refresh,False,0,,ValueError: dock parser produced zero boat trips
+2026-12-23,2026-12-25T20:46:58Z,daily_refresh,True,14,169f503042659bda;c4b8bff27189dc3f;a229eb245c37ddd5;a44f9485be023724;9894b6f95a6d36da;1b559b1498115e87;1cc8bbc0109eac66;7ffe6c3d052e029c;22b1fdd071025724;4fe1cdb453e30166;f12da42877e87bf3;df09a5fd9f6dd512;ec320b2deeef4668;2fc71f653d2085f4,
+2026-12-24,2026-12-25T20:47:00Z,daily_refresh,True,4,a0726d32fba68c74;d82123525f691599;f6c849680b8048bb;4ca0d64da08321ce,
+2026-12-25,2026-12-25T20:47:01Z,daily_refresh,False,0,,ValueError: requested 2026-12-25 but page reported 2026-12-24

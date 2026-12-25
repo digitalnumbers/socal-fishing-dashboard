@@ -1,28 +1,32 @@
 {
- "built_utc": "2026-12-24T20:48:47.249464+00:00",
- "today": "2026-12-24",
- "near_term_last_date": "2026-12-30",
- "extended_from": "2026-12-31",
- "extended_to": "2027-01-23",
+ "built_utc": "2026-12-25T20:47:07.483146+00:00",
+ "today": "2026-12-25",
+ "near_term_last_date": "2026-12-31",
+ "extended_from": "2027-01-01",
+ "extended_to": "2027-01-24",
  "horizon_days": 30,
  "extended_rows": 216,
  "extended_score_rows": 1392,
  "enso_regime": "El Nino",
  "oni": 2.46,
- "analog_years": [],
+ "analog_years": [
+  2016,
+  1998,
+  1983
+ ],
  "cpc_products": {
   "cpc_814_temp": {
    "product": "cpc_814_temp",
    "kind": "temperature",
    "cat": "Above",
-   "prob": 50.0,
-   "signal_f": 0.401,
-   "confidence": 0.25,
-   "issued": "2026-12-23",
-   "valid_from": "2026-12-31",
-   "valid_to": "2027-01-06",
+   "prob": 40.0,
+   "signal_f": 0.161,
+   "confidence": 0.1,
+   "issued": "2026-12-25",
+   "valid_from": "2027-01-02",
+   "valid_to": "2027-01-08",
    "valid_label": "",
-   "shapefile": "cpc/814temp/814temp_20261223.shp"
+   "shapefile": "cpc/814temp/814temp_20261225.shp"
   },
   "cpc_814_prcp": {
    "product": "cpc_814_prcp",
@@ -31,11 +35,11 @@
    "prob": 70.0,
    "signal_f": 0.0,
    "confidence": 0.55,
-   "issued": "2026-12-23",
-   "valid_from": "2026-12-31",
-   "valid_to": "2027-01-06",
+   "issued": "2026-12-25",
+   "valid_from": "2027-01-02",
+   "valid_to": "2027-01-08",
    "valid_label": "",
-   "shapefile": "cpc/814prcp/814prcp_20261223.shp"
+   "shapefile": "cpc/814prcp/814prcp_20261225.shp"
   },
   "cpc_wk34_temp": {
    "product": "cpc_wk34_temp",
@@ -90,7 +94,7 @@
    "shapefile": "cpc/seastemp/lead1_DJF_temp.shp"
   }
  },
- "model_horizon_last_date": "2027-01-08",
+ "model_horizon_last_date": "2027-01-09",
  "tiers": [
   {
    "tier": 1,

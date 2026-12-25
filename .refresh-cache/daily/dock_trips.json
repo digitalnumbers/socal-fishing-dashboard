@@ -1,33 +1,9 @@
 {
- "collected_at_utc": "2026-12-24T20:45:27Z",
+ "collected_at_utc": "2026-12-25T20:45:44Z",
  "fetches": [
   {
-   "report_date": "2026-12-21",
-   "fetched_at_utc": "2026-12-24T20:48:35Z",
-   "ok": true,
-   "trips": [
-    {
-     "report_date": "2026-12-21",
-     "landing": "H&M",
-     "boat": "Excalibur",
-     "trip_type": "twilight",
-     "trip_type_raw": "1/2 Day Twilight",
-     "trip_days": 0.4,
-     "anglers": 10,
-     "kept_json": "{}",
-     "released_json": "{}",
-     "tracked_fish": 0,
-     "raw_text": "Excalibur H&M Landing San Diego, CA | 10 Anglers 1/2 Day Twilight | 14 Spiny Lobster, 11 Rock Crab, 242 Spiny Lobster Released",
-     "source": "San Diego Fish Reports dock totals",
-     "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-21"
-    }
-   ],
-   "error": null,
-   "method": "daily_refresh"
-  },
-  {
    "report_date": "2026-12-22",
-   "fetched_at_utc": "2026-12-24T20:48:37Z",
+   "fetched_at_utc": "2026-12-25T20:46:57Z",
    "ok": false,
    "trips": [],
    "error": "ValueError: dock parser produced zero boat trips",
@@ -35,7 +11,7 @@
   },
   {
    "report_date": "2026-12-23",
-   "fetched_at_utc": "2026-12-24T20:48:38Z",
+   "fetched_at_utc": "2026-12-25T20:46:58Z",
    "ok": true,
    "trips": [
     {
@@ -254,10 +230,79 @@
   },
   {
    "report_date": "2026-12-24",
-   "fetched_at_utc": "2026-12-24T20:48:40Z",
+   "fetched_at_utc": "2026-12-25T20:47:00Z",
+   "ok": true,
+   "trips": [
+    {
+     "report_date": "2026-12-24",
+     "landing": "Fishermans",
+     "boat": "Dolphin",
+     "trip_type": "three_quarter_day",
+     "trip_type_raw": "3/4 Day Offshore",
+     "trip_days": 0.75,
+     "anglers": 45,
+     "kept_json": "{\"yellowfin_tuna\": 57}",
+     "released_json": "{}",
+     "tracked_fish": 57,
+     "raw_text": "Dolphin Fisherman's Landing San Diego, CA | 45 Anglers 3/4 Day Offshore | 57 Yellowfin Tuna (up to 40 pounds)",
+     "source": "San Diego Fish Reports dock totals",
+     "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-24"
+    },
+    {
+     "report_date": "2026-12-24",
+     "landing": "H&M",
+     "boat": "Patriot (SD)",
+     "trip_type": "twilight",
+     "trip_type_raw": "1/2 Day Twilight",
+     "trip_days": 0.4,
+     "anglers": 9,
+     "kept_json": "{}",
+     "released_json": "{}",
+     "tracked_fish": 0,
+     "raw_text": "Patriot (SD) H&M Landing San Diego, CA | 9 Anglers 1/2 Day Twilight | 22 Spiny Lobster, 108 Spiny Lobster Released",
+     "source": "San Diego Fish Reports dock totals",
+     "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-24"
+    },
+    {
+     "report_date": "2026-12-24",
+     "landing": "H&M",
+     "boat": "Chubasco II Oceanside Sea Center Oceanside, CA",
+     "trip_type": "half_day",
+     "trip_type_raw": "1/2 Day AM",
+     "trip_days": 0.5,
+     "anglers": 21,
+     "kept_json": "{\"barracuda\": 1, \"bonito\": 44, \"sand_bass\": 12, \"yellowtail\": 2}",
+     "released_json": "{}",
+     "tracked_fish": 59,
+     "raw_text": "Chubasco II Oceanside Sea Center Oceanside, CA | 21 Anglers 1/2 Day AM | 12 Sand Bass, 1 Barracuda, 2 Yellowtail, 18 Whitefish, 44 Bonito",
+     "source": "San Diego Fish Reports dock totals",
+     "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-24"
+    },
+    {
+     "report_date": "2026-12-24",
+     "landing": "Seaforth",
+     "boat": "New Seaforth",
+     "trip_type": "half_day",
+     "trip_type_raw": "1/2 Day AM",
+     "trip_days": 0.5,
+     "anglers": 41,
+     "kept_json": "{\"bonito\": 100, \"calico_bass\": 1, \"yellowtail\": 11}",
+     "released_json": "{}",
+     "tracked_fish": 112,
+     "raw_text": "New Seaforth Seaforth Sportfishing San Diego, CA | 41 Anglers 1/2 Day AM | 11 Yellowtail, 1 Calico Bass, 100 Bonito, 2 Skipjack Tuna",
+     "source": "San Diego Fish Reports dock totals",
+     "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-24"
+    }
+   ],
+   "error": null,
+   "method": "daily_refresh"
+  },
+  {
+   "report_date": "2026-12-25",
+   "fetched_at_utc": "2026-12-25T20:47:01Z",
    "ok": false,
    "trips": [],
-   "error": "ValueError: requested 2026-12-24 but page reported 2026-12-23",
+   "error": "ValueError: requested 2026-12-25 but page reported 2026-12-24",
    "method": "daily_refresh"
   }
  ]
