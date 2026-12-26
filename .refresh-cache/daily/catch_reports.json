@@ -1,8 +1,8 @@
 {
-  "collected_at_utc": "2026-12-25T20:45:44Z",
+  "collected_at_utc": "2026-12-26T19:30:43Z",
   "sources": [
     {
-      "url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-25",
+      "url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-26",
       "name": "San Diego Fish Reports dock totals",
       "fetched_ok": true,
       "notes": "parsed as report date 2026-12-24"
@@ -21,7 +21,7 @@
         "yellowfin_tuna": 57
       },
       "released": {},
-      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-25",
+      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-26",
       "raw_text": "Dolphin Fisherman's Landing San Diego, CA | 45 Anglers 3/4 Day Offshore | 57 Yellowfin Tuna (up to 40 pounds)"
     },
     {
@@ -39,7 +39,7 @@
         "bonito": 44
       },
       "released": {},
-      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-25",
+      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-26",
       "raw_text": "Chubasco II Oceanside Sea Center Oceanside, CA | 21 Anglers 1/2 Day AM | 12 Sand Bass, 1 Barracuda, 2 Yellowtail, 18 Whitefish, 44 Bonito"
     },
     {
@@ -56,7 +56,7 @@
         "bonito": 100
       },
       "released": {},
-      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-25",
+      "source_url": "https://www.sandiegofishreports.com/dock_totals/boats.php?date=2026-12-26",
       "raw_text": "New Seaforth Seaforth Sportfishing San Diego, CA | 41 Anglers 1/2 Day AM | 11 Yellowtail, 1 Calico Bass, 100 Bonito, 2 Skipjack Tuna"
     }
   ],

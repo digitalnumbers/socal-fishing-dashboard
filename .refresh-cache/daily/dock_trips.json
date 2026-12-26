@@ -1,17 +1,9 @@
 {
- "collected_at_utc": "2026-12-25T20:45:44Z",
+ "collected_at_utc": "2026-12-26T19:30:43Z",
  "fetches": [
   {
-   "report_date": "2026-12-22",
-   "fetched_at_utc": "2026-12-25T20:46:57Z",
-   "ok": false,
-   "trips": [],
-   "error": "ValueError: dock parser produced zero boat trips",
-   "method": "daily_refresh"
-  },
-  {
    "report_date": "2026-12-23",
-   "fetched_at_utc": "2026-12-25T20:46:58Z",
+   "fetched_at_utc": "2026-12-26T19:37:11Z",
    "ok": true,
    "trips": [
     {
@@ -230,7 +222,7 @@
   },
   {
    "report_date": "2026-12-24",
-   "fetched_at_utc": "2026-12-25T20:47:00Z",
+   "fetched_at_utc": "2026-12-26T19:37:12Z",
    "ok": true,
    "trips": [
     {
@@ -299,10 +291,18 @@
   },
   {
    "report_date": "2026-12-25",
-   "fetched_at_utc": "2026-12-25T20:47:01Z",
+   "fetched_at_utc": "2026-12-26T19:37:13Z",
    "ok": false,
    "trips": [],
    "error": "ValueError: requested 2026-12-25 but page reported 2026-12-24",
+   "method": "daily_refresh"
+  },
+  {
+   "report_date": "2026-12-26",
+   "fetched_at_utc": "2026-12-26T19:37:15Z",
+   "ok": false,
+   "trips": [],
+   "error": "ValueError: requested 2026-12-26 but page reported 2026-12-24",
    "method": "daily_refresh"
   }
  ]

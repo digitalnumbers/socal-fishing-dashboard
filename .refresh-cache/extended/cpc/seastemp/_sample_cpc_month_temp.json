@@ -1,11 +1,11 @@
 {
- "cat": "Above",
- "prob": 40.0,
+ "cat": "EC",
+ "prob": 33.0,
  "record": {
-  "Fcst_Date": "2026-11-19",
-  "Valid_Seas": "Dec 2026",
-  "Prob": 40.0,
-  "Cat": "Above"
+  "Fcst_Date": "2026-12-17",
+  "Valid_Seas": "Jan 2027",
+  "Prob": 33.0,
+  "Cat": "EC"
  },
- "shapefile": "cpc/seastemp/lead14_Dec_temp.shp"
+ "shapefile": "cpc/seastemp/lead14_Jan_temp.shp"
 }

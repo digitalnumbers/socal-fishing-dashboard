@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-25T20:48:16Z",
-  "as_of": "2026-12-25",
+  "generated_utc": "2026-12-26T19:39:00Z",
+  "as_of": "2026-12-26",
   "label_version": "L1",
   "method": "rolling-origin walk-forward over as-issued ledger records",
   "ledger": {
-    "issuances": 80,
-    "forecast_rows": 143840,
+    "issuances": 81,
+    "forecast_rows": 145638,
     "first_issue": "2026-08-28",
-    "last_issue": "2026-12-25"
+    "last_issue": "2026-12-26"
   },
   "labels": {
     "rows": 3058,
     "labelled": 1656,
-    "final": 1642,
-    "provisional": 14,
+    "final": 1649,
+    "provisional": 7,
     "insufficient_effort": 348,
     "effort_adjusted_zero": 304,
     "first_fishing_date": "2026-08-14",
@@ -29,7 +29,7 @@
     "excluded_late_lead0_rows": 3886,
     "target_dates": 101,
     "issuances": 78,
-    "final_label_share": 0.981
+    "final_label_share": 0.99
   },
   "models": [
     "baseline_climatology",
@@ -39,7 +39,7 @@
   ],
   "headline": [
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_30d",
       "dimension": "overall",
       "stratum": "all",
@@ -63,7 +63,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_30d",
       "dimension": "overall",
       "stratum": "all",
@@ -87,7 +87,7 @@
       "mae_skill_vs_clim": 0.0139
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_30d",
       "dimension": "overall",
       "stratum": "all",
@@ -111,7 +111,7 @@
       "mae_skill_vs_clim": -0.3048
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_30d",
       "dimension": "overall",
       "stratum": "all",
@@ -135,7 +135,7 @@
       "mae_skill_vs_clim": 0.065
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_30d",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -159,7 +159,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_30d",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -183,7 +183,7 @@
       "mae_skill_vs_clim": 0.0159
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_30d",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -207,7 +207,7 @@
       "mae_skill_vs_clim": -0.3084
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_30d",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -231,7 +231,7 @@
       "mae_skill_vs_clim": 0.0671
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_30d",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -255,7 +255,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_30d",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -279,7 +279,7 @@
       "mae_skill_vs_clim": 0.0077
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_30d",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -303,7 +303,7 @@
       "mae_skill_vs_clim": -0.2905
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_30d",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -327,199 +327,199 @@
       "mae_skill_vs_clim": 0.0582
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_90d",
       "dimension": "overall",
       "stratum": "all",
       "model_id": "baseline_climatology",
-      "n_pairs": 17930,
-      "n_target_dates": 72,
-      "n_issuances": 78,
+      "n_pairs": 17914,
+      "n_target_dates": 71,
+      "n_issuances": 77,
       "sample_flag": "reportable",
-      "exact_hit": 0.1741,
-      "within_one": 0.5226,
-      "mae": 36.24,
+      "exact_hit": 0.174,
+      "within_one": 0.5227,
+      "mae": 36.25,
       "brier": 0.2969,
-      "n_obs_good": 7279,
-      "n_fcst_good": 7752,
-      "obs_good_rate": 0.406,
-      "precision_good": 0.3386,
-      "recall_good": 0.3606,
+      "n_obs_good": 7269,
+      "n_fcst_good": 7740,
+      "obs_good_rate": 0.4058,
+      "precision_good": 0.3382,
+      "recall_good": 0.3602,
       "mean_forecast_score": 53.1,
       "mean_observed_score": 44.9,
       "brier_skill_vs_clim": 0.0,
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_90d",
       "dimension": "overall",
       "stratum": "all",
       "model_id": "baseline_enso",
-      "n_pairs": 17930,
-      "n_target_dates": 72,
-      "n_issuances": 78,
+      "n_pairs": 17914,
+      "n_target_dates": 71,
+      "n_issuances": 77,
       "sample_flag": "reportable",
       "exact_hit": 0.1622,
-      "within_one": 0.5453,
-      "mae": 35.95,
-      "brier": 0.2924,
-      "n_obs_good": 7279,
-      "n_fcst_good": 8516,
-      "obs_good_rate": 0.406,
-      "precision_good": 0.3755,
-      "recall_good": 0.4393,
+      "within_one": 0.5454,
+      "mae": 35.96,
+      "brier": 0.2925,
+      "n_obs_good": 7269,
+      "n_fcst_good": 8502,
+      "obs_good_rate": 0.4058,
+      "precision_good": 0.3751,
+      "recall_good": 0.4387,
       "mean_forecast_score": 54.6,
       "mean_observed_score": 44.9,
-      "brier_skill_vs_clim": 0.0152,
+      "brier_skill_vs_clim": 0.0148,
       "mae_skill_vs_clim": 0.008
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_90d",
       "dimension": "overall",
       "stratum": "all",
       "model_id": "v1",
-      "n_pairs": 17930,
-      "n_target_dates": 72,
-      "n_issuances": 78,
+      "n_pairs": 17914,
+      "n_target_dates": 71,
+      "n_issuances": 77,
       "sample_flag": "reportable",
-      "exact_hit": 0.1621,
-      "within_one": 0.4311,
-      "mae": 40.78,
-      "brier": 0.354,
-      "n_obs_good": 7279,
-      "n_fcst_good": 14997,
-      "obs_good_rate": 0.406,
-      "precision_good": 0.4214,
-      "recall_good": 0.8683,
+      "exact_hit": 0.162,
+      "within_one": 0.4309,
+      "mae": 40.79,
+      "brier": 0.3541,
+      "n_obs_good": 7269,
+      "n_fcst_good": 14982,
+      "obs_good_rate": 0.4058,
+      "precision_good": 0.4212,
+      "recall_good": 0.8682,
       "mean_forecast_score": 75.3,
       "mean_observed_score": 44.9,
-      "brier_skill_vs_clim": -0.1923,
-      "mae_skill_vs_clim": -0.1253
+      "brier_skill_vs_clim": -0.1927,
+      "mae_skill_vs_clim": -0.1252
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_90d",
       "dimension": "overall",
       "stratum": "all",
       "model_id": "v1.1-cal",
-      "n_pairs": 17930,
-      "n_target_dates": 72,
-      "n_issuances": 78,
+      "n_pairs": 17914,
+      "n_target_dates": 71,
+      "n_issuances": 77,
       "sample_flag": "reportable",
-      "exact_hit": 0.2104,
+      "exact_hit": 0.2103,
       "within_one": 0.6456,
       "mae": 32.93,
       "brier": 0.2545,
-      "n_obs_good": 7279,
-      "n_fcst_good": 7315,
-      "obs_good_rate": 0.406,
-      "precision_good": 0.5107,
-      "recall_good": 0.5133,
-      "mean_forecast_score": 56.6,
+      "n_obs_good": 7269,
+      "n_fcst_good": 7300,
+      "obs_good_rate": 0.4058,
+      "precision_good": 0.5105,
+      "recall_good": 0.5127,
+      "mean_forecast_score": 56.5,
       "mean_observed_score": 44.9,
       "brier_skill_vs_clim": 0.1428,
-      "mae_skill_vs_clim": 0.0913
+      "mae_skill_vs_clim": 0.0916
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_90d",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
       "model_id": "baseline_climatology",
-      "n_pairs": 12549,
-      "n_target_dates": 65,
-      "n_issuances": 71,
+      "n_pairs": 12533,
+      "n_target_dates": 64,
+      "n_issuances": 70,
       "sample_flag": "reportable",
       "exact_hit": 0.1818,
-      "within_one": 0.5384,
-      "mae": 36.09,
+      "within_one": 0.5385,
+      "mae": 36.1,
       "brier": 0.2871,
-      "n_obs_good": 4897,
-      "n_fcst_good": 5009,
-      "obs_good_rate": 0.3902,
-      "precision_good": 0.3055,
-      "recall_good": 0.3124,
+      "n_obs_good": 4887,
+      "n_fcst_good": 4997,
+      "obs_good_rate": 0.3899,
+      "precision_good": 0.3048,
+      "recall_good": 0.3116,
       "mean_forecast_score": 52.4,
       "mean_observed_score": 43.7,
       "brier_skill_vs_clim": 0.0,
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_90d",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
       "model_id": "baseline_enso",
-      "n_pairs": 12549,
-      "n_target_dates": 65,
-      "n_issuances": 71,
+      "n_pairs": 12533,
+      "n_target_dates": 64,
+      "n_issuances": 70,
       "sample_flag": "reportable",
       "exact_hit": 0.1675,
-      "within_one": 0.5617,
-      "mae": 35.79,
-      "brier": 0.283,
-      "n_obs_good": 4897,
-      "n_fcst_good": 5697,
-      "obs_good_rate": 0.3902,
-      "precision_good": 0.3547,
-      "recall_good": 0.4127,
+      "within_one": 0.5618,
+      "mae": 35.8,
+      "brier": 0.2831,
+      "n_obs_good": 4887,
+      "n_fcst_good": 5683,
+      "obs_good_rate": 0.3899,
+      "precision_good": 0.354,
+      "recall_good": 0.4117,
       "mean_forecast_score": 54.0,
       "mean_observed_score": 43.7,
-      "brier_skill_vs_clim": 0.0143,
+      "brier_skill_vs_clim": 0.0139,
       "mae_skill_vs_clim": 0.0083
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_90d",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
       "model_id": "v1",
-      "n_pairs": 12549,
-      "n_target_dates": 65,
-      "n_issuances": 71,
+      "n_pairs": 12533,
+      "n_target_dates": 64,
+      "n_issuances": 70,
       "sample_flag": "reportable",
-      "exact_hit": 0.1409,
-      "within_one": 0.3944,
-      "mae": 42.54,
-      "brier": 0.3604,
-      "n_obs_good": 4897,
-      "n_fcst_good": 10811,
-      "obs_good_rate": 0.3902,
-      "precision_good": 0.3849,
-      "recall_good": 0.8497,
+      "exact_hit": 0.1407,
+      "within_one": 0.3942,
+      "mae": 42.55,
+      "brier": 0.3605,
+      "n_obs_good": 4887,
+      "n_fcst_good": 10796,
+      "obs_good_rate": 0.3899,
+      "precision_good": 0.3846,
+      "recall_good": 0.8496,
       "mean_forecast_score": 75.4,
       "mean_observed_score": 43.7,
-      "brier_skill_vs_clim": -0.2553,
+      "brier_skill_vs_clim": -0.2557,
       "mae_skill_vs_clim": -0.1787
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_90d",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
       "model_id": "v1.1-cal",
-      "n_pairs": 12549,
-      "n_target_dates": 65,
-      "n_issuances": 71,
+      "n_pairs": 12533,
+      "n_target_dates": 64,
+      "n_issuances": 70,
       "sample_flag": "reportable",
-      "exact_hit": 0.2001,
-      "within_one": 0.6633,
+      "exact_hit": 0.2,
+      "within_one": 0.6634,
       "mae": 33.49,
-      "brier": 0.2521,
-      "n_obs_good": 4897,
-      "n_fcst_good": 3878,
-      "obs_good_rate": 0.3902,
-      "precision_good": 0.4781,
-      "recall_good": 0.3786,
+      "brier": 0.252,
+      "n_obs_good": 4887,
+      "n_fcst_good": 3863,
+      "obs_good_rate": 0.3899,
+      "precision_good": 0.4776,
+      "recall_good": 0.3775,
       "mean_forecast_score": 54.3,
       "mean_observed_score": 43.7,
-      "brier_skill_vs_clim": 0.1219,
-      "mae_skill_vs_clim": 0.072
+      "brier_skill_vs_clim": 0.1223,
+      "mae_skill_vs_clim": 0.0723
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_90d",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -543,7 +543,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_90d",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -567,7 +567,7 @@
       "mae_skill_vs_clim": 0.0074
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_90d",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -591,7 +591,7 @@
       "mae_skill_vs_clim": -0.0019
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "rolling_90d",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -615,7 +615,7 @@
       "mae_skill_vs_clim": 0.1358
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "season_to_date",
       "dimension": "overall",
       "stratum": "all",
@@ -639,7 +639,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "season_to_date",
       "dimension": "overall",
       "stratum": "all",
@@ -663,7 +663,7 @@
       "mae_skill_vs_clim": 0.0086
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "season_to_date",
       "dimension": "overall",
       "stratum": "all",
@@ -687,7 +687,7 @@
       "mae_skill_vs_clim": -0.1206
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "season_to_date",
       "dimension": "overall",
       "stratum": "all",
@@ -711,7 +711,7 @@
       "mae_skill_vs_clim": 0.0907
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "season_to_date",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -735,7 +735,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "season_to_date",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -759,7 +759,7 @@
       "mae_skill_vs_clim": 0.0092
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "season_to_date",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -783,7 +783,7 @@
       "mae_skill_vs_clim": -0.1721
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "season_to_date",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -807,7 +807,7 @@
       "mae_skill_vs_clim": 0.0722
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "season_to_date",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -831,7 +831,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "season_to_date",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -855,7 +855,7 @@
       "mae_skill_vs_clim": 0.0074
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "season_to_date",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -879,7 +879,7 @@
       "mae_skill_vs_clim": -0.0011
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "season_to_date",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -903,7 +903,7 @@
       "mae_skill_vs_clim": 0.134
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "overall",
       "stratum": "all",
@@ -927,7 +927,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "overall",
       "stratum": "all",
@@ -951,7 +951,7 @@
       "mae_skill_vs_clim": 0.0086
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "overall",
       "stratum": "all",
@@ -975,7 +975,7 @@
       "mae_skill_vs_clim": -0.1206
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "overall",
       "stratum": "all",
@@ -999,7 +999,7 @@
       "mae_skill_vs_clim": 0.0907
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -1023,7 +1023,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -1047,7 +1047,7 @@
       "mae_skill_vs_clim": 0.0092
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -1071,7 +1071,7 @@
       "mae_skill_vs_clim": -0.1721
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -1095,7 +1095,7 @@
       "mae_skill_vs_clim": 0.0722
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -1119,7 +1119,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -1143,7 +1143,7 @@
       "mae_skill_vs_clim": 0.0074
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -1167,7 +1167,7 @@
       "mae_skill_vs_clim": -0.0011
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -1193,7 +1193,7 @@
   ],
   "by_lead": [
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "0-3",
@@ -1217,7 +1217,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "0-3",
@@ -1241,7 +1241,7 @@
       "mae_skill_vs_clim": 0.0074
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "0-3",
@@ -1265,7 +1265,7 @@
       "mae_skill_vs_clim": 0.0217
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "0-3",
@@ -1289,7 +1289,7 @@
       "mae_skill_vs_clim": 0.1503
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "15-30",
@@ -1313,7 +1313,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "15-30",
@@ -1337,7 +1337,7 @@
       "mae_skill_vs_clim": 0.0101
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "15-30",
@@ -1361,7 +1361,7 @@
       "mae_skill_vs_clim": -0.1812
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "15-30",
@@ -1385,7 +1385,7 @@
       "mae_skill_vs_clim": 0.0612
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "4-7",
@@ -1409,7 +1409,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "4-7",
@@ -1433,7 +1433,7 @@
       "mae_skill_vs_clim": 0.0077
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "4-7",
@@ -1457,7 +1457,7 @@
       "mae_skill_vs_clim": -0.0213
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "4-7",
@@ -1481,7 +1481,7 @@
       "mae_skill_vs_clim": 0.1194
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "8-14",
@@ -1505,7 +1505,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "8-14",
@@ -1529,7 +1529,7 @@
       "mae_skill_vs_clim": 0.0077
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "8-14",
@@ -1553,7 +1553,7 @@
       "mae_skill_vs_clim": -0.1564
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "8-14",
@@ -1579,7 +1579,7 @@
   ],
   "strata": [
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "barracuda",
@@ -1603,7 +1603,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "barracuda",
@@ -1627,7 +1627,7 @@
       "mae_skill_vs_clim": 0.0235
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "barracuda",
@@ -1651,7 +1651,7 @@
       "mae_skill_vs_clim": 0.2244
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "barracuda",
@@ -1675,7 +1675,7 @@
       "mae_skill_vs_clim": 0.0288
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "bluefin_tuna",
@@ -1699,7 +1699,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "bluefin_tuna",
@@ -1723,7 +1723,7 @@
       "mae_skill_vs_clim": -0.0224
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "bluefin_tuna",
@@ -1747,7 +1747,7 @@
       "mae_skill_vs_clim": -0.1371
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "bluefin_tuna",
@@ -1771,7 +1771,7 @@
       "mae_skill_vs_clim": 0.055
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "bonito",
@@ -1795,7 +1795,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "bonito",
@@ -1819,7 +1819,7 @@
       "mae_skill_vs_clim": -0.0286
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "bonito",
@@ -1843,7 +1843,7 @@
       "mae_skill_vs_clim": -0.5559
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "bonito",
@@ -1867,7 +1867,7 @@
       "mae_skill_vs_clim": -0.1057
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "calico_bass",
@@ -1891,7 +1891,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "calico_bass",
@@ -1915,7 +1915,7 @@
       "mae_skill_vs_clim": -0.0093
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "calico_bass",
@@ -1939,7 +1939,7 @@
       "mae_skill_vs_clim": -0.4415
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "calico_bass",
@@ -1963,7 +1963,7 @@
       "mae_skill_vs_clim": -0.0107
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "dorado",
@@ -1987,7 +1987,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "dorado",
@@ -2011,7 +2011,7 @@
       "mae_skill_vs_clim": 0.0218
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "dorado",
@@ -2035,7 +2035,7 @@
       "mae_skill_vs_clim": 0.0691
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "dorado",
@@ -2059,7 +2059,7 @@
       "mae_skill_vs_clim": 0.0791
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "rockfish",
@@ -2083,7 +2083,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "rockfish",
@@ -2107,7 +2107,7 @@
       "mae_skill_vs_clim": 0.0407
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "rockfish",
@@ -2131,7 +2131,7 @@
       "mae_skill_vs_clim": 0.0783
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "rockfish",
@@ -2155,7 +2155,7 @@
       "mae_skill_vs_clim": 0.2736
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "sand_bass",
@@ -2179,7 +2179,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "sand_bass",
@@ -2203,7 +2203,7 @@
       "mae_skill_vs_clim": 0.0398
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "sand_bass",
@@ -2227,7 +2227,7 @@
       "mae_skill_vs_clim": 0.1223
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "sand_bass",
@@ -2251,7 +2251,7 @@
       "mae_skill_vs_clim": 0.1094
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "sheephead",
@@ -2275,7 +2275,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "sheephead",
@@ -2299,7 +2299,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "sheephead",
@@ -2323,7 +2323,7 @@
       "mae_skill_vs_clim": -0.4661
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "sheephead",
@@ -2347,7 +2347,7 @@
       "mae_skill_vs_clim": -0.0078
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "yellowfin_tuna",
@@ -2371,7 +2371,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "yellowfin_tuna",
@@ -2395,7 +2395,7 @@
       "mae_skill_vs_clim": 0.0618
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "yellowfin_tuna",
@@ -2419,7 +2419,7 @@
       "mae_skill_vs_clim": 0.4186
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "yellowfin_tuna",
@@ -2443,7 +2443,7 @@
       "mae_skill_vs_clim": 0.3129
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "yellowtail",
@@ -2467,7 +2467,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "yellowtail",
@@ -2491,7 +2491,7 @@
       "mae_skill_vs_clim": -0.048
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "yellowtail",
@@ -2515,7 +2515,7 @@
       "mae_skill_vs_clim": -0.5118
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "species_id",
       "stratum": "yellowtail",
@@ -2539,7 +2539,7 @@
       "mae_skill_vs_clim": 0.0017
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "region_id",
       "stratum": "coronados",
@@ -2563,7 +2563,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "region_id",
       "stratum": "coronados",
@@ -2587,7 +2587,7 @@
       "mae_skill_vs_clim": 0.0022
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "region_id",
       "stratum": "coronados",
@@ -2611,7 +2611,7 @@
       "mae_skill_vs_clim": 0.2296
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "region_id",
       "stratum": "coronados",
@@ -2635,7 +2635,7 @@
       "mae_skill_vs_clim": 0.2296
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "region_id",
       "stratum": "extended_offshore",
@@ -2659,7 +2659,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "region_id",
       "stratum": "extended_offshore",
@@ -2683,7 +2683,7 @@
       "mae_skill_vs_clim": 0.0041
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "region_id",
       "stratum": "extended_offshore",
@@ -2707,7 +2707,7 @@
       "mae_skill_vs_clim": 0.0623
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "region_id",
       "stratum": "extended_offshore",
@@ -2731,7 +2731,7 @@
       "mae_skill_vs_clim": 0.1309
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "region_id",
       "stratum": "kelp_nearshore",
@@ -2755,7 +2755,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "region_id",
       "stratum": "kelp_nearshore",
@@ -2779,7 +2779,7 @@
       "mae_skill_vs_clim": 0.0183
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "region_id",
       "stratum": "kelp_nearshore",
@@ -2803,7 +2803,7 @@
       "mae_skill_vs_clim": -0.2006
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "region_id",
       "stratum": "kelp_nearshore",
@@ -2827,7 +2827,7 @@
       "mae_skill_vs_clim": 0.0751
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "region_id",
       "stratum": "offshore_banks",
@@ -2851,7 +2851,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "region_id",
       "stratum": "offshore_banks",
@@ -2875,7 +2875,7 @@
       "mae_skill_vs_clim": -0.0099
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "region_id",
       "stratum": "offshore_banks",
@@ -2899,7 +2899,7 @@
       "mae_skill_vs_clim": -0.1296
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "region_id",
       "stratum": "offshore_banks",
@@ -2923,7 +2923,7 @@
       "mae_skill_vs_clim": 0.084
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "month",
       "stratum": "08",
@@ -2947,7 +2947,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "month",
       "stratum": "08",
@@ -2971,7 +2971,7 @@
       "mae_skill_vs_clim": -0.0151
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "month",
       "stratum": "08",
@@ -2995,7 +2995,7 @@
       "mae_skill_vs_clim": 0.1626
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "month",
       "stratum": "08",
@@ -3019,7 +3019,7 @@
       "mae_skill_vs_clim": 0.1626
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "month",
       "stratum": "09",
@@ -3043,7 +3043,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "month",
       "stratum": "09",
@@ -3067,7 +3067,7 @@
       "mae_skill_vs_clim": 0.0453
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "month",
       "stratum": "09",
@@ -3091,7 +3091,7 @@
       "mae_skill_vs_clim": 0.0556
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "month",
       "stratum": "09",
@@ -3115,7 +3115,7 @@
       "mae_skill_vs_clim": 0.0556
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "month",
       "stratum": "10",
@@ -3139,7 +3139,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "month",
       "stratum": "10",
@@ -3163,7 +3163,7 @@
       "mae_skill_vs_clim": 0.0071
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "month",
       "stratum": "10",
@@ -3187,7 +3187,7 @@
       "mae_skill_vs_clim": -0.0316
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "month",
       "stratum": "10",
@@ -3211,7 +3211,7 @@
       "mae_skill_vs_clim": 0.0892
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "month",
       "stratum": "11",
@@ -3235,7 +3235,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "month",
       "stratum": "11",
@@ -3259,7 +3259,7 @@
       "mae_skill_vs_clim": 0.0073
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "month",
       "stratum": "11",
@@ -3283,7 +3283,7 @@
       "mae_skill_vs_clim": -0.1247
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "month",
       "stratum": "11",
@@ -3307,7 +3307,7 @@
       "mae_skill_vs_clim": 0.1104
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "month",
       "stratum": "12",
@@ -3331,7 +3331,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "month",
       "stratum": "12",
@@ -3355,7 +3355,7 @@
       "mae_skill_vs_clim": 0.0114
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "month",
       "stratum": "12",
@@ -3379,7 +3379,7 @@
       "mae_skill_vs_clim": -0.3051
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "month",
       "stratum": "12",
@@ -3403,7 +3403,7 @@
       "mae_skill_vs_clim": 0.0472
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "season",
       "stratum": "DJF",
@@ -3427,7 +3427,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "season",
       "stratum": "DJF",
@@ -3451,7 +3451,7 @@
       "mae_skill_vs_clim": 0.0114
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "season",
       "stratum": "DJF",
@@ -3475,7 +3475,7 @@
       "mae_skill_vs_clim": -0.3051
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "season",
       "stratum": "DJF",
@@ -3499,7 +3499,7 @@
       "mae_skill_vs_clim": 0.0472
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "season",
       "stratum": "JJA",
@@ -3523,7 +3523,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "season",
       "stratum": "JJA",
@@ -3547,7 +3547,7 @@
       "mae_skill_vs_clim": -0.0151
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "season",
       "stratum": "JJA",
@@ -3571,7 +3571,7 @@
       "mae_skill_vs_clim": 0.1626
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "season",
       "stratum": "JJA",
@@ -3595,7 +3595,7 @@
       "mae_skill_vs_clim": 0.1626
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "season",
       "stratum": "SON",
@@ -3619,7 +3619,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "season",
       "stratum": "SON",
@@ -3643,7 +3643,7 @@
       "mae_skill_vs_clim": 0.0083
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "season",
       "stratum": "SON",
@@ -3667,7 +3667,7 @@
       "mae_skill_vs_clim": -0.0811
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "season",
       "stratum": "SON",
@@ -3691,7 +3691,7 @@
       "mae_skill_vs_clim": 0.1001
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "enso_regime",
       "stratum": "El Nino",
@@ -3715,7 +3715,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "enso_regime",
       "stratum": "El Nino",
@@ -3739,7 +3739,7 @@
       "mae_skill_vs_clim": 0.0086
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "enso_regime",
       "stratum": "El Nino",
@@ -3763,7 +3763,7 @@
       "mae_skill_vs_clim": -0.1206
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "enso_regime",
       "stratum": "El Nino",
@@ -3787,196 +3787,196 @@
       "mae_skill_vs_clim": 0.0907
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "label_status",
       "stratum": "final",
       "model_id": "baseline_climatology",
-      "n_pairs": 18058,
-      "n_target_dates": 99,
-      "n_issuances": 75,
+      "n_pairs": 18233,
+      "n_target_dates": 100,
+      "n_issuances": 77,
       "sample_flag": "reportable",
-      "exact_hit": 0.1717,
-      "within_one": 0.5138,
-      "mae": 36.19,
-      "brier": 0.2968,
-      "n_obs_good": 7444,
-      "n_fcst_good": 8135,
-      "obs_good_rate": 0.4122,
-      "precision_good": 0.3502,
-      "recall_good": 0.3827,
-      "mean_forecast_score": 53.6,
-      "mean_observed_score": 45.5,
+      "exact_hit": 0.1728,
+      "within_one": 0.5185,
+      "mae": 36.07,
+      "brier": 0.2948,
+      "n_obs_good": 7469,
+      "n_fcst_good": 8160,
+      "obs_good_rate": 0.4096,
+      "precision_good": 0.3522,
+      "recall_good": 0.3848,
+      "mean_forecast_score": 53.5,
+      "mean_observed_score": 45.3,
       "brier_skill_vs_clim": 0.0,
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "label_status",
       "stratum": "final",
       "model_id": "baseline_enso",
-      "n_pairs": 18058,
-      "n_target_dates": 99,
-      "n_issuances": 75,
+      "n_pairs": 18233,
+      "n_target_dates": 100,
+      "n_issuances": 77,
       "sample_flag": "reportable",
-      "exact_hit": 0.162,
-      "within_one": 0.5355,
-      "mae": 35.87,
-      "brier": 0.2921,
-      "n_obs_good": 7444,
+      "exact_hit": 0.1611,
+      "within_one": 0.54,
+      "mae": 35.77,
+      "brier": 0.2903,
+      "n_obs_good": 7469,
       "n_fcst_good": 8951,
-      "obs_good_rate": 0.4122,
+      "obs_good_rate": 0.4096,
       "precision_good": 0.3864,
-      "recall_good": 0.4647,
-      "mean_forecast_score": 55.1,
-      "mean_observed_score": 45.5,
-      "brier_skill_vs_clim": 0.0158,
-      "mae_skill_vs_clim": 0.0088
+      "recall_good": 0.4631,
+      "mean_forecast_score": 55.0,
+      "mean_observed_score": 45.3,
+      "brier_skill_vs_clim": 0.0153,
+      "mae_skill_vs_clim": 0.0083
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "label_status",
       "stratum": "final",
       "model_id": "v1",
-      "n_pairs": 18058,
-      "n_target_dates": 99,
-      "n_issuances": 75,
+      "n_pairs": 18233,
+      "n_target_dates": 100,
+      "n_issuances": 77,
       "sample_flag": "reportable",
-      "exact_hit": 0.1636,
-      "within_one": 0.4346,
-      "mae": 40.51,
-      "brier": 0.3511,
-      "n_obs_good": 7444,
-      "n_fcst_good": 15168,
-      "obs_good_rate": 0.4122,
-      "precision_good": 0.4286,
-      "recall_good": 0.8733,
+      "exact_hit": 0.1628,
+      "within_one": 0.4328,
+      "mae": 40.56,
+      "brier": 0.3528,
+      "n_obs_good": 7469,
+      "n_fcst_good": 15309,
+      "obs_good_rate": 0.4096,
+      "precision_good": 0.4254,
+      "recall_good": 0.8719,
       "mean_forecast_score": 75.6,
-      "mean_observed_score": 45.5,
-      "brier_skill_vs_clim": -0.183,
-      "mae_skill_vs_clim": -0.1194
+      "mean_observed_score": 45.3,
+      "brier_skill_vs_clim": -0.1967,
+      "mae_skill_vs_clim": -0.1245
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "label_status",
       "stratum": "final",
       "model_id": "v1.1-cal",
-      "n_pairs": 18058,
-      "n_target_dates": 99,
-      "n_issuances": 75,
+      "n_pairs": 18233,
+      "n_target_dates": 100,
+      "n_issuances": 77,
       "sample_flag": "reportable",
-      "exact_hit": 0.2131,
-      "within_one": 0.641,
-      "mae": 32.86,
-      "brier": 0.2549,
-      "n_obs_good": 7444,
-      "n_fcst_good": 7701,
-      "obs_good_rate": 0.4122,
-      "precision_good": 0.5179,
-      "recall_good": 0.5357,
-      "mean_forecast_score": 57.4,
-      "mean_observed_score": 45.5,
-      "brier_skill_vs_clim": 0.1412,
-      "mae_skill_vs_clim": 0.092
+      "exact_hit": 0.212,
+      "within_one": 0.643,
+      "mae": 32.84,
+      "brier": 0.2547,
+      "n_obs_good": 7469,
+      "n_fcst_good": 7727,
+      "obs_good_rate": 0.4096,
+      "precision_good": 0.5161,
+      "recall_good": 0.5339,
+      "mean_forecast_score": 57.3,
+      "mean_observed_score": 45.3,
+      "brier_skill_vs_clim": 0.136,
+      "mae_skill_vs_clim": 0.0895
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "label_status",
       "stratum": "provisional",
       "model_id": "baseline_climatology",
-      "n_pairs": 350,
-      "n_target_dates": 2,
-      "n_issuances": 26,
+      "n_pairs": 175,
+      "n_target_dates": 1,
+      "n_issuances": 25,
       "sample_flag": "insufficient",
-      "exact_hit": 0.1971,
-      "within_one": 0.7143,
-      "mae": 34.98,
-      "brier": 0.257,
-      "n_obs_good": 125,
-      "n_fcst_good": 50,
-      "obs_good_rate": 0.3571,
-      "precision_good": 0.5,
-      "recall_good": 0.2,
-      "mean_forecast_score": 44.5,
-      "mean_observed_score": 39.5,
+      "exact_hit": 0.1086,
+      "within_one": 0.4286,
+      "mae": 45.86,
+      "brier": 0.4259,
+      "n_obs_good": 100,
+      "n_fcst_good": 25,
+      "obs_good_rate": 0.5714,
+      "precision_good": 0.0,
+      "recall_good": 0.0,
+      "mean_forecast_score": 44.3,
+      "mean_observed_score": 47.5,
       "brier_skill_vs_clim": 0.0,
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "label_status",
       "stratum": "provisional",
       "model_id": "baseline_enso",
-      "n_pairs": 350,
-      "n_target_dates": 2,
-      "n_issuances": 26,
+      "n_pairs": 175,
+      "n_target_dates": 1,
+      "n_issuances": 25,
       "sample_flag": "insufficient",
-      "exact_hit": 0.0914,
-      "within_one": 0.7886,
-      "mae": 34.9,
-      "brier": 0.2534,
-      "n_obs_good": 125,
+      "exact_hit": 0.1086,
+      "within_one": 0.5771,
+      "mae": 44.48,
+      "brier": 0.4032,
+      "n_obs_good": 100,
       "n_fcst_good": 0,
-      "obs_good_rate": 0.3571,
+      "obs_good_rate": 0.5714,
       "precision_good": null,
       "recall_good": 0.0,
-      "mean_forecast_score": 45.3,
-      "mean_observed_score": 39.5,
-      "brier_skill_vs_clim": 0.014,
-      "mae_skill_vs_clim": 0.0023
+      "mean_forecast_score": 45.1,
+      "mean_observed_score": 47.5,
+      "brier_skill_vs_clim": 0.0533,
+      "mae_skill_vs_clim": 0.0301
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "label_status",
       "stratum": "provisional",
       "model_id": "v1",
-      "n_pairs": 350,
-      "n_target_dates": 2,
-      "n_issuances": 26,
+      "n_pairs": 175,
+      "n_target_dates": 1,
+      "n_issuances": 25,
       "sample_flag": "insufficient",
-      "exact_hit": 0.1914,
-      "within_one": 0.4057,
-      "mae": 41.07,
-      "brier": 0.3779,
-      "n_obs_good": 125,
-      "n_fcst_good": 282,
-      "obs_good_rate": 0.3571,
-      "precision_good": 0.3511,
-      "recall_good": 0.792,
-      "mean_forecast_score": 72.0,
-      "mean_observed_score": 39.5,
-      "brier_skill_vs_clim": -0.4704,
-      "mae_skill_vs_clim": -0.1741
+      "exact_hit": 0.2971,
+      "within_one": 0.56,
+      "mae": 36.48,
+      "brier": 0.2342,
+      "n_obs_good": 100,
+      "n_fcst_good": 141,
+      "obs_good_rate": 0.5714,
+      "precision_good": 0.6241,
+      "recall_good": 0.88,
+      "mean_forecast_score": 73.6,
+      "mean_observed_score": 47.5,
+      "brier_skill_vs_clim": 0.4501,
+      "mae_skill_vs_clim": 0.2045
     },
     {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "window": "all",
       "dimension": "label_status",
       "stratum": "provisional",
       "model_id": "v1.1-cal",
-      "n_pairs": 350,
-      "n_target_dates": 2,
-      "n_issuances": 26,
+      "n_pairs": 175,
+      "n_target_dates": 1,
+      "n_issuances": 25,
       "sample_flag": "insufficient",
-      "exact_hit": 0.1114,
-      "within_one": 0.7457,
-      "mae": 33.73,
-      "brier": 0.2455,
-      "n_obs_good": 125,
-      "n_fcst_good": 67,
-      "obs_good_rate": 0.3571,
-      "precision_good": 0.4179,
-      "recall_good": 0.224,
-      "mean_forecast_score": 51.3,
-      "mean_observed_score": 39.5,
-      "brier_skill_vs_clim": 0.0447,
-      "mae_skill_vs_clim": 0.0357
+      "exact_hit": 0.12,
+      "within_one": 0.64,
+      "mae": 37.04,
+      "brier": 0.2571,
+      "n_obs_good": 100,
+      "n_fcst_good": 41,
+      "obs_good_rate": 0.5714,
+      "precision_good": 0.6829,
+      "recall_good": 0.28,
+      "mean_forecast_score": 52.4,
+      "mean_observed_score": 47.5,
+      "brier_skill_vs_clim": 0.3963,
+      "mae_skill_vs_clim": 0.1923
     }
   ],
   "reliability": [
@@ -4052,198 +4052,6 @@
     }
   ],
   "timeline": [
-    {
-      "target_date": "2026-10-27",
-      "region_id": "extended_offshore",
-      "species_id": "bluefin_tuna",
-      "lead_days": 1,
-      "observed_score": 0.0,
-      "observed_class": "Poor",
-      "label_status": "final",
-      "bite_score": 37.2,
-      "baseline_clim_score": 58.8,
-      "baseline_enso_score": 59.4
-    },
-    {
-      "target_date": "2026-10-27",
-      "region_id": "extended_offshore",
-      "species_id": "dorado",
-      "lead_days": 1,
-      "observed_score": 23.9,
-      "observed_class": "Poor",
-      "label_status": "final",
-      "bite_score": 48.5,
-      "baseline_clim_score": 22.6,
-      "baseline_enso_score": 23.5
-    },
-    {
-      "target_date": "2026-10-27",
-      "region_id": "extended_offshore",
-      "species_id": "rockfish",
-      "lead_days": 1,
-      "observed_score": 0.0,
-      "observed_class": "Poor",
-      "label_status": "final",
-      "bite_score": 26.4,
-      "baseline_clim_score": 60.9,
-      "baseline_enso_score": 60.2
-    },
-    {
-      "target_date": "2026-10-27",
-      "region_id": "extended_offshore",
-      "species_id": "yellowfin_tuna",
-      "lead_days": 1,
-      "observed_score": 100.0,
-      "observed_class": "Excellent",
-      "label_status": "final",
-      "bite_score": 63.5,
-      "baseline_clim_score": 39.7,
-      "baseline_enso_score": 41.2
-    },
-    {
-      "target_date": "2026-10-27",
-      "region_id": "extended_offshore",
-      "species_id": "yellowtail",
-      "lead_days": 1,
-      "observed_score": 0.0,
-      "observed_class": "Poor",
-      "label_status": "final",
-      "bite_score": 47.0,
-      "baseline_clim_score": 61.4,
-      "baseline_enso_score": 62.2
-    },
-    {
-      "target_date": "2026-10-27",
-      "region_id": "kelp_nearshore",
-      "species_id": "barracuda",
-      "lead_days": 1,
-      "observed_score": 32.9,
-      "observed_class": "Poor",
-      "label_status": "final",
-      "bite_score": 52.6,
-      "baseline_clim_score": 62.7,
-      "baseline_enso_score": 62.8
-    },
-    {
-      "target_date": "2026-10-27",
-      "region_id": "kelp_nearshore",
-      "species_id": "bonito",
-      "lead_days": 1,
-      "observed_score": 0.0,
-      "observed_class": "Poor",
-      "label_status": "final",
-      "bite_score": 78.4,
-      "baseline_clim_score": 65.7,
-      "baseline_enso_score": 65.8
-    },
-    {
-      "target_date": "2026-10-27",
-      "region_id": "kelp_nearshore",
-      "species_id": "calico_bass",
-      "lead_days": 1,
-      "observed_score": 74.1,
-      "observed_class": "Good",
-      "label_status": "final",
-      "bite_score": 76.1,
-      "baseline_clim_score": 64.9,
-      "baseline_enso_score": 65.0
-    },
-    {
-      "target_date": "2026-10-27",
-      "region_id": "kelp_nearshore",
-      "species_id": "rockfish",
-      "lead_days": 1,
-      "observed_score": 0.0,
-      "observed_class": "Poor",
-      "label_status": "final",
-      "bite_score": 18.8,
-      "baseline_clim_score": 67.3,
-      "baseline_enso_score": 67.2
-    },
-    {
-      "target_date": "2026-10-27",
-      "region_id": "kelp_nearshore",
-      "species_id": "sand_bass",
-      "lead_days": 1,
-      "observed_score": 89.3,
-      "observed_class": "Very Good",
-      "label_status": "final",
-      "bite_score": 66.4,
-      "baseline_clim_score": 60.0,
-      "baseline_enso_score": 59.9
-    },
-    {
-      "target_date": "2026-10-27",
-      "region_id": "kelp_nearshore",
-      "species_id": "sheephead",
-      "lead_days": 1,
-      "observed_score": 65.1,
-      "observed_class": "Good",
-      "label_status": "final",
-      "bite_score": 67.2,
-      "baseline_clim_score": 66.8,
-      "baseline_enso_score": 66.8
-    },
-    {
-      "target_date": "2026-10-27",
-      "region_id": "kelp_nearshore",
-      "species_id": "yellowtail",
-      "lead_days": 1,
-      "observed_score": 39.5,
-      "observed_class": "Poor",
-      "label_status": "final",
-      "bite_score": 57.3,
-      "baseline_clim_score": 65.1,
-      "baseline_enso_score": 65.2
-    },
-    {
-      "target_date": "2026-10-27",
-      "region_id": "offshore_banks",
-      "species_id": "bonito",
-      "lead_days": 1,
-      "observed_score": 0.0,
-      "observed_class": "Poor",
-      "label_status": "final",
-      "bite_score": 66.6,
-      "baseline_clim_score": 65.4,
-      "baseline_enso_score": 67.3
-    },
-    {
-      "target_date": "2026-10-27",
-      "region_id": "offshore_banks",
-      "species_id": "dorado",
-      "lead_days": 1,
-      "observed_score": 100.0,
-      "observed_class": "Excellent",
-      "label_status": "final",
-      "bite_score": 81.7,
-      "baseline_clim_score": 28.7,
-      "baseline_enso_score": 30.5
-    },
-    {
-      "target_date": "2026-10-27",
-      "region_id": "offshore_banks",
-      "species_id": "yellowfin_tuna",
-      "lead_days": 1,
-      "observed_score": 87.1,
-      "observed_class": "Very Good",
-      "label_status": "final",
-      "bite_score": 81.8,
-      "baseline_clim_score": 55.8,
-      "baseline_enso_score": 58.8
-    },
-    {
-      "target_date": "2026-10-27",
-      "region_id": "offshore_banks",
-      "species_id": "yellowtail",
-      "lead_days": 1,
-      "observed_score": 22.1,
-      "observed_class": "Poor",
-      "label_status": "final",
-      "bite_score": 35.1,
-      "baseline_clim_score": 64.8,
-      "baseline_enso_score": 66.7
-    },
     {
       "target_date": "2026-10-28",
       "region_id": "extended_offshore",
@@ -9711,7 +9519,7 @@
       "lead_days": 1,
       "observed_score": 0.0,
       "observed_class": "Poor",
-      "label_status": "provisional",
+      "label_status": "final",
       "bite_score": 60.5,
       "baseline_clim_score": 46.7,
       "baseline_enso_score": 47.8
@@ -9723,7 +9531,7 @@
       "lead_days": 1,
       "observed_score": 58.1,
       "observed_class": "Fair",
-      "label_status": "provisional",
+      "label_status": "final",
       "bite_score": 64.6,
       "baseline_clim_score": 35.4,
       "baseline_enso_score": 36.6
@@ -9735,7 +9543,7 @@
       "lead_days": 1,
       "observed_score": 1.3,
       "observed_class": "Poor",
-      "label_status": "provisional",
+      "label_status": "final",
       "bite_score": 60.7,
       "baseline_clim_score": 52.1,
       "baseline_enso_score": 52.8
@@ -9747,7 +9555,7 @@
       "lead_days": 1,
       "observed_score": 74.0,
       "observed_class": "Good",
-      "label_status": "provisional",
+      "label_status": "final",
       "bite_score": 19.0,
       "baseline_clim_score": 60.9,
       "baseline_enso_score": 59.2
@@ -9759,7 +9567,7 @@
       "lead_days": 1,
       "observed_score": 24.9,
       "observed_class": "Poor",
-      "label_status": "provisional",
+      "label_status": "final",
       "bite_score": 54.1,
       "baseline_clim_score": 39.5,
       "baseline_enso_score": 40.4
@@ -9771,7 +9579,7 @@
       "lead_days": 1,
       "observed_score": 31.4,
       "observed_class": "Poor",
-      "label_status": "provisional",
+      "label_status": "final",
       "bite_score": 48.7,
       "baseline_clim_score": 41.0,
       "baseline_enso_score": 41.0
@@ -9783,7 +9591,7 @@
       "lead_days": 1,
       "observed_score": 31.3,
       "observed_class": "Poor",
-      "label_status": "provisional",
+      "label_status": "final",
       "bite_score": 66.4,
       "baseline_clim_score": 45.2,
       "baseline_enso_score": 46.8
