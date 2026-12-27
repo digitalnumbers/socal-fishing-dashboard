@@ -1,9 +1,8 @@
 species_id,species,n_days,spearman_rho,pearson_r,spearman_rho_raw_cpue,mean_cpue_per_angler_day,mean_score,total_fish,total_anglers
-dorado,Dorado (Mahi-Mahi),5,0.667,0.545,0.667,0.139,51.1,28,269
-sand_bass,Barred Sand Bass,8,0.381,0.417,0.371,0.668,81.0,130,476
-bonito,Pacific Bonito,8,0.311,0.42,0.192,2.003,93.1,506,536
-yellowtail,California Yellowtail,8,0.262,0.031,0.262,0.357,93.4,230,459
-calico_bass,Calico Bass (Kelp Bass),8,0.144,-0.104,0.157,1.37,88.1,283,395
-sheephead,California Sheephead,6,0.058,-0.044,-0.203,0.152,71.3,17,229
-yellowfin_tuna,Yellowfin Tuna,8,-0.12,-0.553,-0.85,2.166,82.1,2603,1220
-barracuda,California Barracuda,6,-0.429,-0.739,-0.486,0.448,87.1,52,231
+sand_bass,Barred Sand Bass,7,0.577,0.517,0.5,0.701,81.7,100,342
+bonito,Pacific Bonito,7,0.357,0.478,0.179,2.082,94.1,375,391
+yellowtail,California Yellowtail,7,0.321,0.337,0.321,0.395,93.9,224,362
+calico_bass,Calico Bass (Kelp Bass),7,0.25,0.213,0.234,1.439,88.8,248,316
+sheephead,California Sheephead,5,-0.1,-0.197,-0.5,0.147,72.5,10,150
+yellowfin_tuna,Yellowfin Tuna,7,-0.214,-0.531,-0.786,2.12,84.2,2269,1061
+barracuda,California Barracuda,5,-0.6,-0.638,-0.7,0.455,88.4,32,148
