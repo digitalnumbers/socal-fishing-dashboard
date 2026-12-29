@@ -2,5 +2,5 @@ species_id,species,n_days,spearman_rho,pearson_r,spearman_rho_raw_cpue,mean_cpue
 sand_bass,Barred Sand Bass,6,0.522,0.534,0.485,0.652,81.6,91,324
 bonito,Pacific Bonito,6,0.371,0.475,0.086,2.118,94.2,319,331
 yellowtail,California Yellowtail,6,0.314,0.161,0.314,0.226,93.7,28,300
-calico_bass,Calico Bass (Kelp Bass),6,0.257,0.053,0.257,1.145,88.4,184,276
+calico_bass,Calico Bass (Kelp Bass),6,0.257,0.077,0.257,1.145,88.3,184,276
 yellowfin_tuna,Yellowfin Tuna,6,-0.143,-0.536,-0.829,2.113,85.0,1672,881
