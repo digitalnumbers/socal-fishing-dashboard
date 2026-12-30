@@ -1,17 +1,9 @@
 {
- "collected_at_utc": "2026-12-29T21:52:55Z",
+ "collected_at_utc": "2026-12-30T21:30:53Z",
  "fetches": [
   {
-   "report_date": "2026-12-26",
-   "fetched_at_utc": "2026-12-29T21:55:48Z",
-   "ok": false,
-   "trips": [],
-   "error": "RuntimeError: HTTPError: HTTP Error 403: Forbidden",
-   "method": "daily_refresh"
-  },
-  {
    "report_date": "2026-12-27",
-   "fetched_at_utc": "2026-12-29T21:55:54Z",
+   "fetched_at_utc": "2026-12-30T21:32:22Z",
    "ok": false,
    "trips": [],
    "error": "RuntimeError: HTTPError: HTTP Error 403: Forbidden",
@@ -19,7 +11,7 @@
   },
   {
    "report_date": "2026-12-28",
-   "fetched_at_utc": "2026-12-29T21:56:00Z",
+   "fetched_at_utc": "2026-12-30T21:32:27Z",
    "ok": false,
    "trips": [],
    "error": "RuntimeError: HTTPError: HTTP Error 403: Forbidden",
@@ -27,7 +19,15 @@
   },
   {
    "report_date": "2026-12-29",
-   "fetched_at_utc": "2026-12-29T21:56:06Z",
+   "fetched_at_utc": "2026-12-30T21:32:32Z",
+   "ok": false,
+   "trips": [],
+   "error": "RuntimeError: HTTPError: HTTP Error 403: Forbidden",
+   "method": "daily_refresh"
+  },
+  {
+   "report_date": "2026-12-30",
+   "fetched_at_utc": "2026-12-30T21:32:38Z",
    "ok": false,
    "trips": [],
    "error": "RuntimeError: HTTPError: HTTP Error 403: Forbidden",
