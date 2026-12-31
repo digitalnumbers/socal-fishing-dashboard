@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-30T21:33:58Z",
-  "as_of": "2026-12-30",
+  "generated_utc": "2026-12-31T21:32:59Z",
+  "as_of": "2026-12-31",
   "label_version": "L1",
   "method": "rolling-origin walk-forward over as-issued ledger records",
   "ledger": {
-    "issuances": 85,
-    "forecast_rows": 152830,
+    "issuances": 86,
+    "forecast_rows": 154628,
     "first_issue": "2026-08-28",
-    "last_issue": "2026-12-30"
+    "last_issue": "2026-12-31"
   },
   "labels": {
     "rows": 3058,
@@ -26,7 +26,7 @@
   },
   "pairs": {
     "total": 18408,
-    "excluded_late_lead0_rows": 4060,
+    "excluded_late_lead0_rows": 4118,
     "target_dates": 101,
     "issuances": 78,
     "final_label_share": 1.0
@@ -39,7 +39,7 @@
   ],
   "headline": [
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_30d",
       "dimension": "overall",
       "stratum": "all",
@@ -63,7 +63,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_30d",
       "dimension": "overall",
       "stratum": "all",
@@ -87,7 +87,7 @@
       "mae_skill_vs_clim": 0.0114
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_30d",
       "dimension": "overall",
       "stratum": "all",
@@ -111,7 +111,7 @@
       "mae_skill_vs_clim": -0.3051
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_30d",
       "dimension": "overall",
       "stratum": "all",
@@ -135,7 +135,7 @@
       "mae_skill_vs_clim": 0.0472
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_30d",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -159,7 +159,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_30d",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -183,7 +183,7 @@
       "mae_skill_vs_clim": 0.0124
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_30d",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -207,7 +207,7 @@
       "mae_skill_vs_clim": -0.3017
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_30d",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -231,7 +231,7 @@
       "mae_skill_vs_clim": 0.0549
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_30d",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -255,7 +255,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_30d",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -279,7 +279,7 @@
       "mae_skill_vs_clim": 0.0082
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_30d",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -303,7 +303,7 @@
       "mae_skill_vs_clim": -0.3168
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_30d",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -327,7 +327,7 @@
       "mae_skill_vs_clim": 0.0198
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_90d",
       "dimension": "overall",
       "stratum": "all",
@@ -351,7 +351,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_90d",
       "dimension": "overall",
       "stratum": "all",
@@ -375,7 +375,7 @@
       "mae_skill_vs_clim": 0.008
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_90d",
       "dimension": "overall",
       "stratum": "all",
@@ -399,7 +399,7 @@
       "mae_skill_vs_clim": -0.1252
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_90d",
       "dimension": "overall",
       "stratum": "all",
@@ -423,7 +423,7 @@
       "mae_skill_vs_clim": 0.0916
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_90d",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -447,7 +447,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_90d",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -471,7 +471,7 @@
       "mae_skill_vs_clim": 0.0083
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_90d",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -495,7 +495,7 @@
       "mae_skill_vs_clim": -0.1787
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_90d",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -519,7 +519,7 @@
       "mae_skill_vs_clim": 0.0723
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_90d",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -543,7 +543,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_90d",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -567,7 +567,7 @@
       "mae_skill_vs_clim": 0.0074
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_90d",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -591,7 +591,7 @@
       "mae_skill_vs_clim": -0.0019
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "rolling_90d",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -615,7 +615,7 @@
       "mae_skill_vs_clim": 0.1358
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "season_to_date",
       "dimension": "overall",
       "stratum": "all",
@@ -639,7 +639,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "season_to_date",
       "dimension": "overall",
       "stratum": "all",
@@ -663,7 +663,7 @@
       "mae_skill_vs_clim": 0.0086
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "season_to_date",
       "dimension": "overall",
       "stratum": "all",
@@ -687,7 +687,7 @@
       "mae_skill_vs_clim": -0.1206
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "season_to_date",
       "dimension": "overall",
       "stratum": "all",
@@ -711,7 +711,7 @@
       "mae_skill_vs_clim": 0.0907
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "season_to_date",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -735,7 +735,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "season_to_date",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -759,7 +759,7 @@
       "mae_skill_vs_clim": 0.0092
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "season_to_date",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -783,7 +783,7 @@
       "mae_skill_vs_clim": -0.1721
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "season_to_date",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -807,7 +807,7 @@
       "mae_skill_vs_clim": 0.0722
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "season_to_date",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -831,7 +831,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "season_to_date",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -855,7 +855,7 @@
       "mae_skill_vs_clim": 0.0074
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "season_to_date",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -879,7 +879,7 @@
       "mae_skill_vs_clim": -0.0011
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "season_to_date",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -903,7 +903,7 @@
       "mae_skill_vs_clim": 0.134
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "overall",
       "stratum": "all",
@@ -927,7 +927,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "overall",
       "stratum": "all",
@@ -951,7 +951,7 @@
       "mae_skill_vs_clim": 0.0086
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "overall",
       "stratum": "all",
@@ -975,7 +975,7 @@
       "mae_skill_vs_clim": -0.1206
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "overall",
       "stratum": "all",
@@ -999,7 +999,7 @@
       "mae_skill_vs_clim": 0.0907
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -1023,7 +1023,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -1047,7 +1047,7 @@
       "mae_skill_vs_clim": 0.0092
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -1071,7 +1071,7 @@
       "mae_skill_vs_clim": -0.1721
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "horizon_group",
       "stratum": "outlook_8_30",
@@ -1095,7 +1095,7 @@
       "mae_skill_vs_clim": 0.0722
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -1119,7 +1119,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -1143,7 +1143,7 @@
       "mae_skill_vs_clim": 0.0074
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -1167,7 +1167,7 @@
       "mae_skill_vs_clim": -0.0011
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "horizon_group",
       "stratum": "short_0_7",
@@ -1193,7 +1193,7 @@
   ],
   "by_lead": [
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "0-3",
@@ -1217,7 +1217,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "0-3",
@@ -1241,7 +1241,7 @@
       "mae_skill_vs_clim": 0.0074
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "0-3",
@@ -1265,7 +1265,7 @@
       "mae_skill_vs_clim": 0.0217
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "0-3",
@@ -1289,7 +1289,7 @@
       "mae_skill_vs_clim": 0.1503
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "15-30",
@@ -1313,7 +1313,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "15-30",
@@ -1337,7 +1337,7 @@
       "mae_skill_vs_clim": 0.0101
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "15-30",
@@ -1361,7 +1361,7 @@
       "mae_skill_vs_clim": -0.1812
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "15-30",
@@ -1385,7 +1385,7 @@
       "mae_skill_vs_clim": 0.0612
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "4-7",
@@ -1409,7 +1409,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "4-7",
@@ -1433,7 +1433,7 @@
       "mae_skill_vs_clim": 0.0077
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "4-7",
@@ -1457,7 +1457,7 @@
       "mae_skill_vs_clim": -0.0213
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "4-7",
@@ -1481,7 +1481,7 @@
       "mae_skill_vs_clim": 0.1194
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "8-14",
@@ -1505,7 +1505,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "8-14",
@@ -1529,7 +1529,7 @@
       "mae_skill_vs_clim": 0.0077
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "8-14",
@@ -1553,7 +1553,7 @@
       "mae_skill_vs_clim": -0.1564
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "lead_bucket",
       "stratum": "8-14",
@@ -1579,7 +1579,7 @@
   ],
   "strata": [
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "barracuda",
@@ -1603,7 +1603,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "barracuda",
@@ -1627,7 +1627,7 @@
       "mae_skill_vs_clim": 0.0235
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "barracuda",
@@ -1651,7 +1651,7 @@
       "mae_skill_vs_clim": 0.2244
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "barracuda",
@@ -1675,7 +1675,7 @@
       "mae_skill_vs_clim": 0.0288
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "bluefin_tuna",
@@ -1699,7 +1699,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "bluefin_tuna",
@@ -1723,7 +1723,7 @@
       "mae_skill_vs_clim": -0.0224
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "bluefin_tuna",
@@ -1747,7 +1747,7 @@
       "mae_skill_vs_clim": -0.1371
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "bluefin_tuna",
@@ -1771,7 +1771,7 @@
       "mae_skill_vs_clim": 0.055
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "bonito",
@@ -1795,7 +1795,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "bonito",
@@ -1819,7 +1819,7 @@
       "mae_skill_vs_clim": -0.0286
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "bonito",
@@ -1843,7 +1843,7 @@
       "mae_skill_vs_clim": -0.5559
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "bonito",
@@ -1867,7 +1867,7 @@
       "mae_skill_vs_clim": -0.1057
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "calico_bass",
@@ -1891,7 +1891,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "calico_bass",
@@ -1915,7 +1915,7 @@
       "mae_skill_vs_clim": -0.0093
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "calico_bass",
@@ -1939,7 +1939,7 @@
       "mae_skill_vs_clim": -0.4415
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "calico_bass",
@@ -1963,7 +1963,7 @@
       "mae_skill_vs_clim": -0.0107
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "dorado",
@@ -1987,7 +1987,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "dorado",
@@ -2011,7 +2011,7 @@
       "mae_skill_vs_clim": 0.0218
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "dorado",
@@ -2035,7 +2035,7 @@
       "mae_skill_vs_clim": 0.0691
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "dorado",
@@ -2059,7 +2059,7 @@
       "mae_skill_vs_clim": 0.0791
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "rockfish",
@@ -2083,7 +2083,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "rockfish",
@@ -2107,7 +2107,7 @@
       "mae_skill_vs_clim": 0.0407
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "rockfish",
@@ -2131,7 +2131,7 @@
       "mae_skill_vs_clim": 0.0783
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "rockfish",
@@ -2155,7 +2155,7 @@
       "mae_skill_vs_clim": 0.2736
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "sand_bass",
@@ -2179,7 +2179,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "sand_bass",
@@ -2203,7 +2203,7 @@
       "mae_skill_vs_clim": 0.0398
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "sand_bass",
@@ -2227,7 +2227,7 @@
       "mae_skill_vs_clim": 0.1223
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "sand_bass",
@@ -2251,7 +2251,7 @@
       "mae_skill_vs_clim": 0.1094
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "sheephead",
@@ -2275,7 +2275,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "sheephead",
@@ -2299,7 +2299,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "sheephead",
@@ -2323,7 +2323,7 @@
       "mae_skill_vs_clim": -0.4661
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "sheephead",
@@ -2347,7 +2347,7 @@
       "mae_skill_vs_clim": -0.0078
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "yellowfin_tuna",
@@ -2371,7 +2371,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "yellowfin_tuna",
@@ -2395,7 +2395,7 @@
       "mae_skill_vs_clim": 0.0618
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "yellowfin_tuna",
@@ -2419,7 +2419,7 @@
       "mae_skill_vs_clim": 0.4186
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "yellowfin_tuna",
@@ -2443,7 +2443,7 @@
       "mae_skill_vs_clim": 0.3129
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "yellowtail",
@@ -2467,7 +2467,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "yellowtail",
@@ -2491,7 +2491,7 @@
       "mae_skill_vs_clim": -0.048
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "yellowtail",
@@ -2515,7 +2515,7 @@
       "mae_skill_vs_clim": -0.5118
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "species_id",
       "stratum": "yellowtail",
@@ -2539,7 +2539,7 @@
       "mae_skill_vs_clim": 0.0017
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "region_id",
       "stratum": "coronados",
@@ -2563,7 +2563,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "region_id",
       "stratum": "coronados",
@@ -2587,7 +2587,7 @@
       "mae_skill_vs_clim": 0.0022
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "region_id",
       "stratum": "coronados",
@@ -2611,7 +2611,7 @@
       "mae_skill_vs_clim": 0.2296
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "region_id",
       "stratum": "coronados",
@@ -2635,7 +2635,7 @@
       "mae_skill_vs_clim": 0.2296
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "region_id",
       "stratum": "extended_offshore",
@@ -2659,7 +2659,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "region_id",
       "stratum": "extended_offshore",
@@ -2683,7 +2683,7 @@
       "mae_skill_vs_clim": 0.0041
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "region_id",
       "stratum": "extended_offshore",
@@ -2707,7 +2707,7 @@
       "mae_skill_vs_clim": 0.0623
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "region_id",
       "stratum": "extended_offshore",
@@ -2731,7 +2731,7 @@
       "mae_skill_vs_clim": 0.1309
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "region_id",
       "stratum": "kelp_nearshore",
@@ -2755,7 +2755,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "region_id",
       "stratum": "kelp_nearshore",
@@ -2779,7 +2779,7 @@
       "mae_skill_vs_clim": 0.0183
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "region_id",
       "stratum": "kelp_nearshore",
@@ -2803,7 +2803,7 @@
       "mae_skill_vs_clim": -0.2006
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "region_id",
       "stratum": "kelp_nearshore",
@@ -2827,7 +2827,7 @@
       "mae_skill_vs_clim": 0.0751
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "region_id",
       "stratum": "offshore_banks",
@@ -2851,7 +2851,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "region_id",
       "stratum": "offshore_banks",
@@ -2875,7 +2875,7 @@
       "mae_skill_vs_clim": -0.0099
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "region_id",
       "stratum": "offshore_banks",
@@ -2899,7 +2899,7 @@
       "mae_skill_vs_clim": -0.1296
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "region_id",
       "stratum": "offshore_banks",
@@ -2923,7 +2923,7 @@
       "mae_skill_vs_clim": 0.084
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "month",
       "stratum": "08",
@@ -2947,7 +2947,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "month",
       "stratum": "08",
@@ -2971,7 +2971,7 @@
       "mae_skill_vs_clim": -0.0151
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "month",
       "stratum": "08",
@@ -2995,7 +2995,7 @@
       "mae_skill_vs_clim": 0.1626
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "month",
       "stratum": "08",
@@ -3019,7 +3019,7 @@
       "mae_skill_vs_clim": 0.1626
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "month",
       "stratum": "09",
@@ -3043,7 +3043,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "month",
       "stratum": "09",
@@ -3067,7 +3067,7 @@
       "mae_skill_vs_clim": 0.0453
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "month",
       "stratum": "09",
@@ -3091,7 +3091,7 @@
       "mae_skill_vs_clim": 0.0556
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "month",
       "stratum": "09",
@@ -3115,7 +3115,7 @@
       "mae_skill_vs_clim": 0.0556
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "month",
       "stratum": "10",
@@ -3139,7 +3139,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "month",
       "stratum": "10",
@@ -3163,7 +3163,7 @@
       "mae_skill_vs_clim": 0.0071
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "month",
       "stratum": "10",
@@ -3187,7 +3187,7 @@
       "mae_skill_vs_clim": -0.0316
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "month",
       "stratum": "10",
@@ -3211,7 +3211,7 @@
       "mae_skill_vs_clim": 0.0892
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "month",
       "stratum": "11",
@@ -3235,7 +3235,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "month",
       "stratum": "11",
@@ -3259,7 +3259,7 @@
       "mae_skill_vs_clim": 0.0073
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "month",
       "stratum": "11",
@@ -3283,7 +3283,7 @@
       "mae_skill_vs_clim": -0.1247
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "month",
       "stratum": "11",
@@ -3307,7 +3307,7 @@
       "mae_skill_vs_clim": 0.1104
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "month",
       "stratum": "12",
@@ -3331,7 +3331,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "month",
       "stratum": "12",
@@ -3355,7 +3355,7 @@
       "mae_skill_vs_clim": 0.0114
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "month",
       "stratum": "12",
@@ -3379,7 +3379,7 @@
       "mae_skill_vs_clim": -0.3051
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "month",
       "stratum": "12",
@@ -3403,7 +3403,7 @@
       "mae_skill_vs_clim": 0.0472
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "season",
       "stratum": "DJF",
@@ -3427,7 +3427,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "season",
       "stratum": "DJF",
@@ -3451,7 +3451,7 @@
       "mae_skill_vs_clim": 0.0114
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "season",
       "stratum": "DJF",
@@ -3475,7 +3475,7 @@
       "mae_skill_vs_clim": -0.3051
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "season",
       "stratum": "DJF",
@@ -3499,7 +3499,7 @@
       "mae_skill_vs_clim": 0.0472
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "season",
       "stratum": "JJA",
@@ -3523,7 +3523,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "season",
       "stratum": "JJA",
@@ -3547,7 +3547,7 @@
       "mae_skill_vs_clim": -0.0151
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "season",
       "stratum": "JJA",
@@ -3571,7 +3571,7 @@
       "mae_skill_vs_clim": 0.1626
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "season",
       "stratum": "JJA",
@@ -3595,7 +3595,7 @@
       "mae_skill_vs_clim": 0.1626
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "season",
       "stratum": "SON",
@@ -3619,7 +3619,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "season",
       "stratum": "SON",
@@ -3643,7 +3643,7 @@
       "mae_skill_vs_clim": 0.0083
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "season",
       "stratum": "SON",
@@ -3667,7 +3667,7 @@
       "mae_skill_vs_clim": -0.0811
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "season",
       "stratum": "SON",
@@ -3691,7 +3691,7 @@
       "mae_skill_vs_clim": 0.1001
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "enso_regime",
       "stratum": "El Nino",
@@ -3715,7 +3715,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "enso_regime",
       "stratum": "El Nino",
@@ -3739,7 +3739,7 @@
       "mae_skill_vs_clim": 0.0086
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "enso_regime",
       "stratum": "El Nino",
@@ -3763,7 +3763,7 @@
       "mae_skill_vs_clim": -0.1206
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "enso_regime",
       "stratum": "El Nino",
@@ -3787,7 +3787,7 @@
       "mae_skill_vs_clim": 0.0907
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "label_status",
       "stratum": "final",
@@ -3811,7 +3811,7 @@
       "mae_skill_vs_clim": 0.0
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "label_status",
       "stratum": "final",
@@ -3835,7 +3835,7 @@
       "mae_skill_vs_clim": 0.0086
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "label_status",
       "stratum": "final",
@@ -3859,7 +3859,7 @@
       "mae_skill_vs_clim": -0.1206
     },
     {
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "window": "all",
       "dimension": "label_status",
       "stratum": "final",
@@ -3956,198 +3956,6 @@
     }
   ],
   "timeline": [
-    {
-      "target_date": "2026-11-01",
-      "region_id": "extended_offshore",
-      "species_id": "bluefin_tuna",
-      "lead_days": 0,
-      "observed_score": 0.0,
-      "observed_class": "Poor",
-      "label_status": "final",
-      "bite_score": 13.7,
-      "baseline_clim_score": 56.3,
-      "baseline_enso_score": 59.2
-    },
-    {
-      "target_date": "2026-11-01",
-      "region_id": "extended_offshore",
-      "species_id": "dorado",
-      "lead_days": 0,
-      "observed_score": 100.0,
-      "observed_class": "Excellent",
-      "label_status": "final",
-      "bite_score": 16.8,
-      "baseline_clim_score": 13.4,
-      "baseline_enso_score": 15.3
-    },
-    {
-      "target_date": "2026-11-01",
-      "region_id": "extended_offshore",
-      "species_id": "rockfish",
-      "lead_days": 0,
-      "observed_score": 0.0,
-      "observed_class": "Poor",
-      "label_status": "final",
-      "bite_score": 9.8,
-      "baseline_clim_score": 58.8,
-      "baseline_enso_score": 55.8
-    },
-    {
-      "target_date": "2026-11-01",
-      "region_id": "extended_offshore",
-      "species_id": "yellowfin_tuna",
-      "lead_days": 0,
-      "observed_score": 100.0,
-      "observed_class": "Excellent",
-      "label_status": "final",
-      "bite_score": 26.9,
-      "baseline_clim_score": 31.4,
-      "baseline_enso_score": 35.4
-    },
-    {
-      "target_date": "2026-11-01",
-      "region_id": "extended_offshore",
-      "species_id": "yellowtail",
-      "lead_days": 0,
-      "observed_score": 0.0,
-      "observed_class": "Poor",
-      "label_status": "final",
-      "bite_score": 23.2,
-      "baseline_clim_score": 56.8,
-      "baseline_enso_score": 60.4
-    },
-    {
-      "target_date": "2026-11-01",
-      "region_id": "kelp_nearshore",
-      "species_id": "barracuda",
-      "lead_days": 0,
-      "observed_score": 0.0,
-      "observed_class": "Poor",
-      "label_status": "final",
-      "bite_score": 42.9,
-      "baseline_clim_score": 57.9,
-      "baseline_enso_score": 60.1
-    },
-    {
-      "target_date": "2026-11-01",
-      "region_id": "kelp_nearshore",
-      "species_id": "bonito",
-      "lead_days": 0,
-      "observed_score": 0.0,
-      "observed_class": "Poor",
-      "label_status": "final",
-      "bite_score": 57.3,
-      "baseline_clim_score": 60.0,
-      "baseline_enso_score": 63.8
-    },
-    {
-      "target_date": "2026-11-01",
-      "region_id": "kelp_nearshore",
-      "species_id": "calico_bass",
-      "lead_days": 0,
-      "observed_score": 2.6,
-      "observed_class": "Poor",
-      "label_status": "final",
-      "bite_score": 55.7,
-      "baseline_clim_score": 60.4,
-      "baseline_enso_score": 61.9
-    },
-    {
-      "target_date": "2026-11-01",
-      "region_id": "kelp_nearshore",
-      "species_id": "rockfish",
-      "lead_days": 0,
-      "observed_score": 0.0,
-      "observed_class": "Poor",
-      "label_status": "final",
-      "bite_score": 10.1,
-      "baseline_clim_score": 65.4,
-      "baseline_enso_score": 62.0
-    },
-    {
-      "target_date": "2026-11-01",
-      "region_id": "kelp_nearshore",
-      "species_id": "sand_bass",
-      "lead_days": 0,
-      "observed_score": 12.6,
-      "observed_class": "Poor",
-      "label_status": "final",
-      "bite_score": 50.8,
-      "baseline_clim_score": 53.1,
-      "baseline_enso_score": 55.4
-    },
-    {
-      "target_date": "2026-11-01",
-      "region_id": "kelp_nearshore",
-      "species_id": "sheephead",
-      "lead_days": 0,
-      "observed_score": 0.0,
-      "observed_class": "Poor",
-      "label_status": "final",
-      "bite_score": 45.2,
-      "baseline_clim_score": 64.9,
-      "baseline_enso_score": 64.9
-    },
-    {
-      "target_date": "2026-11-01",
-      "region_id": "kelp_nearshore",
-      "species_id": "yellowtail",
-      "lead_days": 0,
-      "observed_score": 0.0,
-      "observed_class": "Poor",
-      "label_status": "final",
-      "bite_score": 47.8,
-      "baseline_clim_score": 60.6,
-      "baseline_enso_score": 64.4
-    },
-    {
-      "target_date": "2026-11-01",
-      "region_id": "offshore_banks",
-      "species_id": "bonito",
-      "lead_days": 0,
-      "observed_score": 0.0,
-      "observed_class": "Poor",
-      "label_status": "final",
-      "bite_score": 33.2,
-      "baseline_clim_score": 59.7,
-      "baseline_enso_score": 64.6
-    },
-    {
-      "target_date": "2026-11-01",
-      "region_id": "offshore_banks",
-      "species_id": "dorado",
-      "lead_days": 0,
-      "observed_score": 0.0,
-      "observed_class": "Poor",
-      "label_status": "final",
-      "bite_score": 39.6,
-      "baseline_clim_score": 14.2,
-      "baseline_enso_score": 16.8
-    },
-    {
-      "target_date": "2026-11-01",
-      "region_id": "offshore_banks",
-      "species_id": "yellowfin_tuna",
-      "lead_days": 0,
-      "observed_score": 75.2,
-      "observed_class": "Very Good",
-      "label_status": "final",
-      "bite_score": 42.7,
-      "baseline_clim_score": 46.3,
-      "baseline_enso_score": 53.1
-    },
-    {
-      "target_date": "2026-11-01",
-      "region_id": "offshore_banks",
-      "species_id": "yellowtail",
-      "lead_days": 0,
-      "observed_score": 0.0,
-      "observed_class": "Poor",
-      "label_status": "final",
-      "bite_score": 26.0,
-      "baseline_clim_score": 60.3,
-      "baseline_enso_score": 65.2
-    },
     {
       "target_date": "2026-11-02",
       "region_id": "extended_offshore",
