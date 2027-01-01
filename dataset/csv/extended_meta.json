@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-31T21:31:51.941054+00:00",
- "today": "2026-12-31",
- "near_term_last_date": "2027-01-06",
- "extended_from": "2027-01-07",
- "extended_to": "2027-01-30",
+ "built_utc": "2027-01-01T21:48:37.130674+00:00",
+ "today": "2027-01-01",
+ "near_term_last_date": "2027-01-07",
+ "extended_from": "2027-01-08",
+ "extended_to": "2027-01-31",
  "horizon_days": 30,
  "extended_rows": 216,
  "extended_score_rows": 1392,
@@ -17,27 +17,27 @@
    "product": "cpc_814_temp",
    "kind": "temperature",
    "cat": "Above",
-   "prob": 50.0,
-   "signal_f": 0.401,
-   "confidence": 0.25,
-   "issued": "2026-12-31",
-   "valid_from": "2027-01-08",
-   "valid_to": "2027-01-14",
+   "prob": 40.0,
+   "signal_f": 0.161,
+   "confidence": 0.1,
+   "issued": "2027-01-01",
+   "valid_from": "2027-01-09",
+   "valid_to": "2027-01-15",
    "valid_label": "",
-   "shapefile": "cpc/814temp/814temp_20261231.shp"
+   "shapefile": "cpc/814temp/814temp_20270101.shp"
   },
   "cpc_814_prcp": {
    "product": "cpc_814_prcp",
    "kind": "precipitation",
    "cat": "Above",
-   "prob": 40.0,
+   "prob": 33.0,
    "signal_f": 0.0,
-   "confidence": 0.1,
-   "issued": "2026-12-31",
-   "valid_from": "2027-01-08",
-   "valid_to": "2027-01-14",
+   "confidence": 0.0,
+   "issued": "2027-01-01",
+   "valid_from": "2027-01-09",
+   "valid_to": "2027-01-15",
    "valid_label": "",
-   "shapefile": "cpc/814prcp/814prcp_20261231.shp"
+   "shapefile": "cpc/814prcp/814prcp_20270101.shp"
   },
   "cpc_wk34_temp": {
    "product": "cpc_wk34_temp",
@@ -92,7 +92,7 @@
    "shapefile": "cpc/seastemp/lead1_JFM_temp.shp"
   }
  },
- "model_horizon_last_date": "2027-01-15",
+ "model_horizon_last_date": "2027-01-16",
  "tiers": [
   {
    "tier": 1,

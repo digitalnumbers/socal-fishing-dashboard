@@ -385,3 +385,7 @@ report_date,fetched_at_utc,ingest_method,ok,n_trips,raw_ids,error
 2026-12-29,2026-12-31T21:31:32Z,daily_refresh,False,0,,RuntimeError: HTTPError: HTTP Error 403: Forbidden
 2026-12-30,2026-12-31T21:31:36Z,daily_refresh,False,0,,RuntimeError: HTTPError: HTTP Error 403: Forbidden
 2026-12-31,2026-12-31T21:31:41Z,daily_refresh,False,0,,RuntimeError: HTTPError: HTTP Error 403: Forbidden
+2026-12-29,2027-01-01T21:48:08Z,daily_refresh,False,0,,RuntimeError: HTTPError: HTTP Error 403: Forbidden
+2026-12-30,2027-01-01T21:48:14Z,daily_refresh,False,0,,RuntimeError: HTTPError: HTTP Error 403: Forbidden
+2026-12-31,2027-01-01T21:48:19Z,daily_refresh,False,0,,RuntimeError: HTTPError: HTTP Error 403: Forbidden
+2027-01-01,2027-01-01T21:48:24Z,daily_refresh,False,0,,RuntimeError: HTTPError: HTTP Error 403: Forbidden
